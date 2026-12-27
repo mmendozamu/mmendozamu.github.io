@@ -18,8 +18,8 @@
 <link rel="apple-touch-icon" href="img/icono-180.png">
 <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/marcelo-mendoza.webp" as="image" type="image/webp">
-<link rel="stylesheet" href="css/estilos.css?v=36e8cc03">
-<link rel="stylesheet" href="css/portada.css?v=49c4ec98">
+<link rel="stylesheet" href="css/estilos.css?v=1a797c0e">
+<link rel="stylesheet" href="css/portada.css?v=6abaf9d3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Marcelo Mendoza","url":"https://mmendozamu.github.io/","image":"https://mmendozamu.github.io/img/marcelo-mendoza.webp","telephone":"+56910213406","jobTitle":"Relator, mentor y consultor en innovación y emprendimiento","address":{"@type":"PostalAddress","addressRegion":"Biobío","addressCountry":"CL"},"sameAs":["https://www.linkedin.com/in/mendozamarcelo","https://www.instagram.com/marcelomendozabiobio/","https://github.com/mmendozamu"]}
 </script>
@@ -39,7 +39,7 @@
       <div class="dice">
         <h1>De la idea a&nbsp;la&nbsp;acción</h1>
         <p class="frase">Soy Marcelo Mendoza, Ingeniero&nbsp;(E) en Administración de Empresas, relator, mentor y consultor en innovación y emprendimiento. Trabajo con emprendedores, pymes e instituciones del Biobío.</p>
-        <p class="acciones"><a class="boton" href="#caminos">Ver cómo te puedo ayudar</a> <a href="autodiagnostico/">Revisar mi negocio en tres minutos</a></p>
+        <p class="acciones"><a class="boton" href="#caminos">Ver cómo te puedo ayudar</a> <a href="#orientador">Cuéntame qué necesitas</a></p>
       </div>
       <img class="retrato" src="img/marcelo-mendoza.webp" width="710" height="710" alt="Marcelo Mendoza">
     </div>
@@ -53,6 +53,23 @@
     </div>
   </section>
 
+  <section class="orienta" id="orientador" aria-labelledby="t-orienta">
+    <div class="marco">
+      <h2 id="t-orienta">¿Qué necesitas resolver hoy?</h2>
+      <p class="intro">Elige una opción o escríbelo como se lo contarías a un amigo. Te muestro por dónde partir. Lo que escribes no se guarda.</p>
+      <div class="frases" role="group" aria-label="En qué etapa estás">
+        <button type="button" class="etapa" data-frase="Quiero emprender" data-ver="Partir con una idea|Formalizar tu negocio">Quiero emprender</button>
+        <button type="button" class="etapa" data-frase="Quiero hacer crecer mi negocio" data-ver="Hacer crecer tu negocio|Conseguir más clientes">Quiero hacer crecer mi negocio</button>
+        <button type="button" data-frase="No sé cuánto cobrar">No sé cuánto cobrar</button>
+        <button type="button" data-frase="Pierdo tiempo en tareas repetidas">Pierdo tiempo en tareas repetidas</button>
+        <button type="button" data-frase="Quiero postular a un fondo">Quiero postular a un fondo</button>
+        <button type="button" data-frase="Busco un relator para un taller">Busco un relator</button>
+      </div>
+      <form id="o-form"><label for="o-texto">O cuéntame en una frase</label><input id="o-texto" maxlength="300" autocomplete="off" placeholder="Vendo harto, pero la plata no alcanza"><button class="boton oscuro">Orientarme</button></form>
+      <noscript><p>Para usar el orientador activa JavaScript, o <a href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20contigo%20sobre%20" target="_blank" rel="noopener">escríbeme por WhatsApp</a>.</p></noscript>
+      <div id="o-respuesta" aria-live="polite"></div>
+    </div>
+  </section>
   <section class="tablero" id="canvas" aria-labelledby="t-lienzo">
     <div class="marco">
       <h2 id="t-lienzo">Mi propio modelo, en una lámina</h2>
@@ -164,6 +181,8 @@
   <p>La lámina adapta el lienzo de modelo de negocio de <a href="https://www.strategyzer.com" target="_blank" rel="noopener">Strategyzer</a>.</p>
 </footer>
 <script src="js/lienzo.js?v=8ee6507d"></script>
+<script defer src="js/minisearch.min.js?v=c1f6f0dd"></script>
+<script defer src="js/orientador.js?v=02e78258"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "75a44a1a9ccf4971a05fa679f5bfab12"}'></script>
 </body>
 </html>

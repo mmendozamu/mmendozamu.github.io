@@ -45,7 +45,9 @@
 .tablero .lienzo h3 a:focus-visible::after{outline:3px solid var(--oro);outline-offset:2px}
 .tablero .lienzo small{margin-top:.15rem;font-stretch:100%}
 .tablero .ir{margin-top:auto;padding-top:.7rem;font-weight:700;color:var(--azul);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
-.tablero .lienzo>section:not(.valor):hover{background:var(--cielo)}
+.tablero .lienzo>section{transition:background-color .25s}
+.tablero .ir{transition:text-underline-offset .2s,text-decoration-color .2s}
+@media(hover:hover){.tablero .lienzo>section:not(.valor):hover{background:var(--cielo)}.tablero .lienzo>section:hover .ir{text-decoration-color:var(--oro);text-decoration-thickness:2px;text-underline-offset:.32em}}
 .tablero .lienzo>.valor{justify-content:center;padding:1.6rem 1.35rem 1.75rem}
 .tablero .valor h3{font-size:1.35rem}
 .tablero .valor p[data-b]{font-size:clamp(1.35rem,1.1rem + .9vw,1.75rem);line-height:1.28;font-weight:700;text-wrap:pretty}
