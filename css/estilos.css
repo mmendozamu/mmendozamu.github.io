@@ -331,4 +331,5 @@ html{scroll-padding-top:5rem}
   h2,h3,h4,.intro{break-after:avoid}
   li,article,fieldset,details,.metodo li,.lienzo>section,.ema-a>*,.comunas>*,.contacto,.invita{break-inside:avoid}
   .marco{width:calc(100% - 1.5rem)}
+  .contacto{padding-block:1.5rem!important;margin-top:1.5rem!important}
 }
