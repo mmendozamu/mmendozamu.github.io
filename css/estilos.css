@@ -202,3 +202,4 @@ img{display:block;max-width:100%;height:auto}
 .numero{font-weight:600}
 @media(max-width:47.99rem){.captura img{width:auto;max-width:none;height:26rem}}
 .ema .marco>*{min-width:0}
+.aviso-404{font-size:2.2rem;line-height:1.15}
