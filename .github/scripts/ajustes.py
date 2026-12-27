@@ -3,7 +3,8 @@
   python3 .github/scripts/ajustes.py --estadisticas CODIGO_DE_CLOUDFLARE
   python3 .github/scripts/ajustes.py --agenda https://calendar.app.google/...
 
-Sin opciones, solo marca la versión de los estilos y scripts, para que nadie vea una copia antigua.
+Siempre marca la versión de los estilos y scripts, para que nadie vea una copia antigua, y hace que
+WhatsApp, la agenda y los demás enlaces a otros sitios se abran en una ventana nueva.
 Se puede repetir sin duplicar nada.
 """
 import argparse, hashlib, html, pathlib, re
@@ -27,6 +28,12 @@ def version(m):
     return f'{m[1]}{m[2]}?v={hashlib.sha256(ruta.read_bytes()).hexdigest()[:8]}"'
 
 
+def ventana(m):
+    if 'target=' in m[0] or 'mmendozamu.github.io' in m[1]:
+        return m[0]
+    return m[0][:-1] + ' target="_blank" rel="noopener">'
+
+
 for archivo in RAIZ.rglob('*.html'):
     antes = t = archivo.read_text(encoding='utf-8')
     if a.estadisticas:
@@ -38,6 +45,7 @@ for archivo in RAIZ.rglob('*.html'):
         t = re.sub(r'(<section class="contacto".*?Escribirme por WhatsApp</a>)',
                    lambda m: m[1] + f' <a class="boton claro" href="{html.escape(a.agenda)}">Reservar una hora</a>', t, flags=re.S)
     t = re.sub(r'((?:href|src)=")((?!https?:)[^"?]+\.(?:css|js))(?:\?v=\w+)?"', version, t)
+    t = re.sub(r'<a\b[^>]*?href="(https?://[^"]+)"[^>]*>', ventana, t)
     if t != antes:
         archivo.write_text(t, encoding='utf-8')
         cambios += 1

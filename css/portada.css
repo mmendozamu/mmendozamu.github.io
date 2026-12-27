@@ -5,7 +5,7 @@
 .hero h1{font-size:clamp(3.1rem,1.2rem + 8vw,7rem);font-weight:850;font-stretch:125%;line-height:.93;letter-spacing:-.03em}
 .hero .frase{max-width:36ch;font-size:clamp(1.15rem,1rem + .7vw,1.45rem)}
 .hero .acciones a:not(.boton){color:var(--blanco)}
-.retrato{order:-1;justify-self:start;width:9.5rem;margin:2.25rem 0 -4rem;aspect-ratio:1;object-fit:cover;object-position:50% 38%;border:.4rem solid var(--oro);border-radius:50%}
+.retrato{order:-1;justify-self:start;width:9.5rem;margin:2.25rem 0 -4rem;aspect-ratio:1;object-fit:cover;border:.4rem solid var(--oro);border-radius:50%}
 .dice{padding-bottom:2.75rem}
 @media(min-width:56rem){.hero .marco{grid-template-columns:minmax(0,1fr) clamp(15rem,31vw,25rem);gap:3rem;align-items:center}.dice{padding-bottom:clamp(2.75rem,5vw,4.25rem)}.retrato{order:0;width:100%;margin:0;border-width:.7rem}}
 .caminos{display:grid}
