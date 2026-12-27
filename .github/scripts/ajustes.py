@@ -24,7 +24,7 @@ for archivo in RAIZ.rglob('*.html'):
     if a.estadisticas:
         t = re.sub(r'\n<script defer src="https://static\.cloudflareinsights\.com[^\n]*</script>', '', t)
         t = t.replace("script-src 'self';", f"script-src 'self' {BALIZA}; connect-src https://cloudflareinsights.com;")
-        t = t.replace('\n</body>', f'\n<script defer src="{BALIZA}" data-cf-beacon=\'{{"token": "{a.estadisticas}"}}\'></script>\n</body>')
+        t = re.sub(r'\n?</body>', lambda _: f'\n<script defer src="{BALIZA}" data-cf-beacon=\'{{"token": "{a.estadisticas}"}}\'></script>\n</body>', t)
     if a.agenda:
         t = re.sub(r' <a class="boton claro" [^>]*>Reservar una hora</a>', '', t)
         t = re.sub(r'(<section class="contacto".*?Escribirme por WhatsApp</a>)',

@@ -2,7 +2,7 @@
 
 Página principal de mis proyectos: https://mmendozamu.github.io
 
-Es un sitio estático, sin dependencias ni rastreadores. Se edita directamente y GitHub Pages lo publica.
+Es un sitio estático, sin dependencias. Las visitas se cuentan con Cloudflare Web Analytics, sin cookies. Se edita directamente y GitHub Pages lo publica.
 
 | Archivo | Para qué sirve |
 |---|---|
