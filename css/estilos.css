@@ -199,7 +199,7 @@ img{display:block;max-width:100%;height:auto}
 .vista{padding-bottom:clamp(3.5rem,8vw,6rem)}
 .vista figure{margin:0}
 .vista figcaption{margin-top:.75rem;color:var(--suave)}
-.numero{font-weight:600}
 @media(max-width:47.99rem){.captura img{width:auto;max-width:none;height:26rem}}
 .ema .marco>*{min-width:0}
 .aviso-404{font-size:2.2rem;line-height:1.15}
+.con-icono{display:inline-flex;align-items:center;gap:.6rem}
