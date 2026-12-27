@@ -72,5 +72,7 @@
   .tablero .lienzo{grid-template-columns:repeat(4,1fr);grid-template-areas:none}.tablero .lienzo>section{grid-area:auto;padding:.7rem;break-inside:avoid}.tablero .lienzo>.valor{grid-column:1/-1}.tablero .valor p[data-b]{font-size:14pt}.tablero .lienzo p{font-size:9pt}
   .ema-a .capturas img,.ema-a img{width:100%;min-width:0;height:auto}.ruta-a{break-inside:avoid}
   .tablero{padding-block:1.5rem}.ruta-a{padding-top:1.5rem}
-  .ema-a{grid-template-columns:1.3fr 1fr}.lista{grid-template-columns:repeat(3,1fr);column-gap:1.25rem}
+  .ema-a{grid-template-columns:1.3fr 1fr}.lista{grid-template-columns:repeat(4,1fr);gap:1rem 1.1rem;font-size:9pt}
+  .proyectos,.trayectoria{padding-block:1.25rem!important;margin-top:1.25rem!important}
+  footer,footer p{margin-top:.4rem!important;padding-block:0!important;break-before:avoid}
 }
