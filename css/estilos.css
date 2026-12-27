@@ -334,3 +334,36 @@ html{scroll-padding-top:65px}
   .marco{width:calc(100% - 1.5rem)}
   .contacto{padding-block:1.5rem!important;margin-top:1.5rem!important}
 }
+
+/* Calculadora de precios */
+.calc{display:grid;gap:3rem 4.5rem}
+.calc fieldset{border:0;border-top:2px solid var(--azul);margin:2rem 0 0;padding:1.1rem 0 0;display:grid;gap:1.25rem 1.75rem;min-width:0}
+.calc legend{float:left;width:100%;font-weight:750;font-size:1.2rem;font-stretch:112%;padding:0;grid-column:1/-1}
+.campo{display:flex;flex-direction:column;min-width:0}
+.campo label{font-weight:650}
+.campo small{font-size:.9rem;color:var(--suave);line-height:1.4}
+.caja{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.4rem}
+.caja i{font-style:normal;color:var(--suave)}
+.caja input,.caja select{font:inherit;color:inherit;background:var(--blanco);border:1.5px solid var(--suave);border-radius:4px;padding:.55rem .7rem;width:100%;min-width:0;min-height:2.9rem}
+.caja input{font-variant-numeric:tabular-nums}
+.caja input[aria-invalid]{border-color:#b3261e;border-width:2px}
+.salida{background:var(--azul);color:var(--blanco);padding:clamp(1.5rem,4vw,2.25rem);border-radius:6px;align-self:start}
+.salida .numero strong{display:block;font-size:clamp(2.8rem,2rem + 3vw,4rem);line-height:1.05;font-weight:850;font-stretch:115%;color:var(--oro)}
+.salida .numero{margin-top:.5rem}
+.salida dl{margin:1.5rem 0 0}
+.salida dl div{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px solid #ffffff40}
+.salida dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.salida #equilibrio{margin-top:1.1rem}
+.salida .hoy{margin-top:1rem;background:var(--blanco);color:var(--tinta);padding:.8rem 1rem;border-radius:4px;font-weight:600}
+.salida [hidden],.salida p:empty{display:none}
+.salida .nota-wa{margin-top:.8rem;font-size:.95rem;color:#b9cbe0}
+.limpiar{margin-top:.9rem}
+.articulo.guia{padding-block:0}.guia h2:first-child{margin-top:0}.guia h3{margin-top:1.75rem}.guia h2+h3{margin-top:1rem}
+.guia .copiar{background:var(--blanco)}
+.salida .hoy+.hoy{margin-top:.6rem}
+.campo.ancho{grid-column:1/-1}
+.tabla{overflow-x:auto}.tabla table{border-collapse:collapse;width:100%;font-size:1.0625rem}.tabla caption{text-align:left;font-weight:700;padding-bottom:.5rem}.tabla th,.tabla td{text-align:left;padding:.55rem .75rem .55rem 0;border-bottom:1px solid #b3c4d8;vertical-align:top;line-height:1.35}.tabla td{font-variant-numeric:tabular-nums}
+.guia h3+p{margin-top:.3rem}
+@media(min-width:36rem){.calc fieldset{grid-template-columns:1fr 1fr}}
+@media(min-width:62rem){.calc{grid-template-columns:1.35fr 1fr}.salida{position:sticky;top:6rem}}
+@media print{.salida{position:static}}

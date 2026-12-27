@@ -4,7 +4,7 @@
   const pasos = {
     caja: ['Caja', 'Anota lo que entró y salió en los últimos tres meses. Parte con la cartola del banco.', '../recursos/flujo-de-caja/', 'Usar la plantilla de flujo de caja'],
     cliente: ['Cliente', 'Describe a tus últimos cinco clientes: quiénes son, qué compraron y cómo llegaron. Busca qué tienen en común.', '../recursos/descargas/canvas-para-imprimir.pdf', 'Llenar el Canvas'],
-    margen: ['Precios y costos', 'Toma tu producto más vendido y suma todo lo que te cuesta entregarlo, incluido tu tiempo. Compara ese total con el precio.', '../recursos/flujo-de-caja/', 'Ordenar tus gastos'],
+    margen: ['Precios y costos', 'Toma tu producto más vendido y suma todo lo que te cuesta entregarlo, incluido tu tiempo. Compara ese total con el precio.', '../recursos/cuanto-cobrar/', 'Calcular tu precio'],
     propuesta: ['Propuesta de valor', 'Pregúntales a tres clientes por qué te eligieron. Usa sus palabras en tu próxima publicación.', '../recursos/descargas/canvas-para-imprimir.pdf', 'Llenar el Canvas'],
     ventas: ['Ventas', 'Escribe los pasos desde la primera pregunta hasta el pago. Después vuelve a escribirles a quienes cotizaron esta semana y no compraron.', '../talleres/', 'Ver los talleres'],
     formalizacion: ['Formalización', 'Haz una lista de lo que te falta: inicio de actividades, patente y permisos de tu rubro. Parte por lo que te impide vender.', '../pro-gestion/', 'Ver los trámites en que ayudo'],

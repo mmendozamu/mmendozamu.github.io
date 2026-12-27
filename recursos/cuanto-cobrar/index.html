@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js; connect-src https://cloudflareinsights.com; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cuánto cobrar? Calculadora de precios para pymes | Marcelo Mendoza</title>
+<meta name="description" content="Calcula el precio de tu producto o servicio con tus costos, tu tiempo, tus gastos fijos y el IVA o la retención de honorarios. Gratis y sin registro.">
+<meta name="theme-color" content="#1F3A5F">
+<link rel="canonical" href="https://mmendozamu.github.io/recursos/cuanto-cobrar/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="¿Cuánto cobrar? Calculadora de precios para pymes | Marcelo Mendoza">
+<meta property="og:description" content="Calcula el precio de tu producto o servicio con tus costos, tu tiempo, tus gastos fijos y el IVA o la retención de honorarios. Gratis y sin registro.">
+<meta property="og:url" content="https://mmendozamu.github.io/recursos/cuanto-cobrar/">
+<meta property="og:image" content="https://mmendozamu.github.io/img/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/icono-180.png">
+<link rel="preload" href="../../fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/estilos.css?v=36e8cc03">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="marco">
+    <a class="marca" href="../../">Marcelo Mendoza</a>
+    <nav aria-label="Principal"><a href="../../talleres/">Talleres</a> <a href="../../pro-gestion/">Consultoría</a> <a href="../../digital/">Digital</a> <a href="../../recursos/">Recursos</a> <a href="../../#trayectoria">Trayectoria</a> <a href="#contacto">Contacto</a></nav>
+    <a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20contigo%20sobre%20" aria-label="Conversemos por WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Conversemos</a>
+  </div>
+</header>
+<div class="inicio ficha">
+  <div class="marco">
+    <h1>¿Cuánto deberías cobrar?</h1>
+    <p class="frase">Anota lo que te cuesta vender y mira qué precio cubre tus gastos, paga tu tiempo y te deja ganancia.</p>
+    <p class="estado">Todo se calcula en tu teléfono o computador. Nada se guarda ni se envía.</p>
+  </div>
+</div>
+
+<main id="contenido">
+  <section class="bloque" aria-labelledby="t-calc">
+    <div class="marco calc">
+      <form id="calc">
+        <h2 id="t-calc">Tus números</h2>
+        <p class="estado" id="aviso">Viene con un ejemplo inventado: alguien que hace velas y las vende en ferias. Cámbialo por lo tuyo.</p>
+        <p class="limpiar"><button class="simple" type="button" id="limpiar">Borrar el ejemplo</button></p>
+        <fieldset><legend>Cada venta</legend>
+          <div class="campo"><label for="mat">Materiales o insumos</label><small id="a-mat">Si das boleta o factura con IVA, anótalos sin IVA.</small><span class="caja"><i>$</i><input id="mat" type="text" inputmode="decimal" autocomplete="off" value="2.200" aria-describedby="a-mat"></span></div>
+          <div class="campo"><label for="merma">Material que se pierde</label><small id="a-merma">Lo que se echa a perder, sobra o hay que rehacer. Si no aplica, 0.</small><span class="caja"><input id="merma" type="text" inputmode="decimal" autocomplete="off" value="5" aria-describedby="a-merma"><i>%</i></span></div>
+          <div class="campo ancho"><label for="otros">Envase, despacho y otros</label><small id="a-otros">Lo que pagas solo cuando vendes, sin contar la comisión.</small><span class="caja"><i>$</i><input id="otros" type="text" inputmode="decimal" autocomplete="off" value="450" aria-describedby="a-otros"></span></div>
+          <div class="campo"><label for="min">Tiempo que te toma</label><small id="a-min">Cuenta preparar, atender y entregar.</small><span class="caja"><input id="min" type="text" inputmode="decimal" autocomplete="off" value="25" aria-describedby="a-min"><i>minutos</i></span></div>
+          <div class="campo"><label for="hora">Lo que vale tu hora</label><small id="a-hora">Si tu sueldo ya está en los gastos fijos, escribe 0 para no contarlo dos veces.</small><span class="caja"><i>$</i><input id="hora" type="text" inputmode="decimal" autocomplete="off" value="5.000" aria-describedby="a-hora"></span></div>
+        </fieldset>
+        <fieldset><legend>Tu mes</legend>
+          <div class="campo"><label for="fijos">Gastos fijos del mes</label><small id="a-fijos">Arriendo, internet, contador, desgaste de equipos: lo que pagas aunque no vendas.</small><span class="caja"><i>$</i><input id="fijos" type="text" inputmode="decimal" autocomplete="off" value="90.000" aria-describedby="a-fijos"></span></div>
+          <div class="campo"><label for="ventas">Ventas que haces al mes</label><small id="a-ventas">Usa un mes normal, no el mejor.</small><span class="caja"><input id="ventas" type="text" inputmode="decimal" autocomplete="off" value="60" aria-describedby="a-ventas"><i>ventas</i></span></div>
+        </fieldset>
+        <fieldset><legend>Tu precio</legend>
+          <div class="campo"><label for="com">Comisión por tarjeta o plataforma</label><small id="a-com">Si no pagas comisión, escribe 0.</small><span class="caja"><input id="com" type="text" inputmode="decimal" autocomplete="off" value="3" aria-describedby="a-com"><i>%</i></span></div>
+          <div class="campo"><label for="gan">Ganancia que buscas</label><small id="a-gan">Es una parte del precio, no un recargo sobre el costo.</small><span class="caja"><input id="gan" type="text" inputmode="decimal" autocomplete="off" value="25" aria-describedby="a-gan"><i>%</i></span></div>
+          <div class="campo ancho"><label for="doc">Documento que entregas</label><span class="caja"><select id="doc"><option value="iva">Boleta o factura con IVA</option><option value="hon">Boleta de honorarios</option><option value="exe">Documento sin IVA</option></select></span></div>
+        </fieldset>
+        <fieldset><legend>Para comparar, si quieres</legend>
+          <div class="campo"><label for="actual">Lo que cobras hoy</label><small id="a-actual">El total que paga tu cliente.</small><span class="caja"><i>$</i><input id="actual" type="text" inputmode="decimal" autocomplete="off" value="9.000" aria-describedby="a-actual"></span></div>
+          <div class="campo"><label for="desc">Descuento que quieres probar</label><small id="a-desc">Sobre el precio que da la calculadora.</small><span class="caja"><input id="desc" type="text" inputmode="decimal" autocomplete="off" value="10" aria-describedby="a-desc"><i>%</i></span></div>
+        </fieldset>
+        <noscript><p><strong>La calculadora necesita JavaScript.</strong> Más abajo está la cuenta explicada para hacerla a mano.</p></noscript>
+      </form>
+      <div class="salida" id="salida" hidden>
+        <h2>Tu precio</h2>
+        <p class="numero" aria-live="polite"><strong id="precio"></strong><span id="cierra"></span></p>
+        <div id="detalle">
+          <dl id="partes"></dl>
+          <p id="equilibrio"></p>
+          <p class="hoy" id="hoy"></p>
+          <p class="hoy" id="rebaja"></p>
+        </div>
+        <p class="acciones"><a class="boton con-icono" id="enviar" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20us%C3%A9%20tu%20calculadora%20de%20precios." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Revisarlo con Marcelo</a></p>
+        <p class="nota-wa">Abre WhatsApp con tu precio escrito. Lo revisas y decides si lo mandas.</p>
+      </div>
+    </div>
+  </section>
+  <section class="proyectos">
+    <div class="marco articulo guia">
+      <h2>¿Es un gasto fijo o de cada venta?</h2>
+      <p>Usa la pregunta que hago en mis talleres: si este mes no vendes nada, ¿lo tienes que pagar igual? Si la respuesta es sí, es fijo, como el arriendo o el internet. Si es no, va en cada venta, como los materiales, el envase o la comisión de la tarjeta.</p>
+      <h2>La cuenta, paso a paso</h2>
+      <p>Suma lo que te cuesta una venta: materiales con su merma, envase, despacho y tu tiempo. Agrégale la parte de los gastos fijos que le toca, que es el total del mes dividido por tus ventas.</p>
+      <p>Después divide ese costo por lo que queda del precio al sacar la comisión y tu ganancia. Si tu costo es $10.000, no pagas comisión y quieres ganar 30%, la cuenta es 10.000 dividido por 0,70. Da $14.286. El IVA se agrega al final y quedan cerca de $17.000.</p>
+      <h2>Recargo y margen no son lo mismo</h2>
+      <p>Si a esos $10.000 les sumas 30%, vendes a $13.000 y ganas $3.000. Eso es 23% del precio, no 30%. La diferencia se nota cuando das un descuento: con 25% menos venderías a $9.750, bajo tu costo.</p>
+      <div class="tabla"><table>
+        <caption>Cuánto sumarle al costo para ganar lo que buscas</caption>
+        <thead><tr><th scope="col">Quieres ganar</th><th scope="col">Divide tu costo por</th><th scope="col">Es como sumarle</th></tr></thead>
+        <tbody><tr><td>20%</td><td>0,80</td><td>25%</td></tr><tr><td>25%</td><td>0,75</td><td>33,3%</td></tr><tr><td>30%</td><td>0,70</td><td>42,9%</td></tr><tr><td>40%</td><td>0,60</td><td>66,7%</td></tr><tr><td>50%</td><td>0,50</td><td>100%</td></tr></tbody>
+      </table></div>
+      <h2>Lo que suele quedar fuera</h2>
+      <ul>
+        <li><strong>Tu tiempo.</strong> Si no está en la cuenta, el negocio funciona solo mientras trabajes gratis.</li>
+        <li><strong>La merma.</strong> Si compras 10 kilos y aprovechas 9, cada kilo útil te sale 11% más caro.</li>
+        <li><strong>El desgaste.</strong> Una máquina de $120.000 que dura un año son $10.000 al mes en tus gastos fijos.</li>
+        <li><strong>El IVA y la retención.</strong> El IVA que cobras se declara, no es ganancia. Y en las boletas de honorarios, la retención sube a 16% el 1 de enero de 2027 y a 17% en 2028, según el <a href="https://www.sii.cl/destacados/boletas_honorarios/" target="_blank" rel="noopener">SII</a>. Es un anticipo de tus impuestos y cotizaciones, así que en el momento recibes menos que el total de la boleta.</li>
+      </ul>
+      <h2>El número es tu piso, no la respuesta final</h2>
+      <p>La calculadora te dice cuánto necesitas cobrar. Para decidir, compáralo con dos cosas más: qué alternativas tiene tu cliente y por qué te elegiría a ti, por ejemplo por rapidez, garantía o confianza.</p>
+      <p>Si te da más alto que la competencia, no bajes el precio altiro. Revisa qué parte del costo pesa más o prueba un formato distinto. Antes de un descuento, piensa en un pack o en un regalo de bajo costo.</p>
+      <h2>Pídele a la IA que te ayude a comparar</h2>
+      <p>Copia este texto, cambia lo que va entre corchetes y revisa los cálculos antes de decidir.</p>
+      <div class="copiar"><p>Actúa como analista comercial de mi pyme. Vendo [producto o servicio] en [comuna] a [tipo de cliente]. Mis gastos fijos del mes son [$], cada venta me cuesta [$] y hoy cobro [$]. Vendo [cantidad] al mes. Mi problema es [margen bajo, muchos descuentos u otro]. Compara dos escenarios de precio y muéstrame las fórmulas, los supuestos, los riesgos y una prueba simple para hacer con clientes. No inventes precios de mercado ni datos que falten: pregúntame.</p><button type="button" class="simple" hidden>Copiar</button></div>
+      <p class="estado">Es una guía para tomar decisiones, no una asesoría tributaria. Tu caso confírmalo con tu contador.</p>
+    </div>
+  </section>
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+    <div class="marco">
+      <h2 id="t-contacto">¿El número te sorprendió?</h2>
+      <p>Lo revisamos juntos y vemos por dónde partir.</p>
+      <p class="acciones"><a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20us%C3%A9%20tu%20calculadora%20de%20precios%20y%20quiero%20revisar%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Escribirme por WhatsApp</a> <a class="boton claro" href="https://calendar.app.google/bbJz2wiqFJggZBwE7" target="_blank" rel="noopener">Reservar una hora</a> <a href="https://www.linkedin.com/in/mendozamarcelo" target="_blank" rel="noopener">LinkedIn</a> <a href="https://www.instagram.com/marcelomendozabiobio/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="marco pie">
+  <p>Marcelo Mendoza, Región del Biobío, Chile. Este sitio cuenta visitas con Cloudflare, sin cookies.</p>
+  <p><a href="../../">Volver a la portada</a></p>
+</footer>
+<script src="../../js/precio.js?v=51165167"></script><script src="../../js/copiar.js?v=6e48fea7"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "75a44a1a9ccf4971a05fa679f5bfab12"}'></script>
+</body>
+</html>
