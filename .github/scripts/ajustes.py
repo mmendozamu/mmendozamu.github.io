@@ -3,9 +3,10 @@
   python3 .github/scripts/ajustes.py --estadisticas CODIGO_DE_CLOUDFLARE
   python3 .github/scripts/ajustes.py --agenda https://calendar.app.google/...
 
+Sin opciones, solo marca la versión de los estilos y scripts, para que nadie vea una copia antigua.
 Se puede repetir sin duplicar nada.
 """
-import argparse, html, pathlib, re
+import argparse, hashlib, html, pathlib, re
 
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
 p = argparse.ArgumentParser()
@@ -19,6 +20,13 @@ if a.agenda and not re.match(r'https://(calendar\.app\.google|calendar\.google\.
 
 BALIZA = 'https://static.cloudflareinsights.com/beacon.min.js'
 cambios = 0
+
+
+def version(m):
+    ruta = (archivo.parent / m[2]).resolve() if not m[2].startswith('/') else RAIZ / m[2][1:]
+    return f'{m[1]}{m[2]}?v={hashlib.sha256(ruta.read_bytes()).hexdigest()[:8]}"'
+
+
 for archivo in RAIZ.rglob('*.html'):
     antes = t = archivo.read_text(encoding='utf-8')
     if a.estadisticas:
@@ -29,6 +37,7 @@ for archivo in RAIZ.rglob('*.html'):
         t = re.sub(r' <a class="boton claro" [^>]*>Reservar una hora</a>', '', t)
         t = re.sub(r'(<section class="contacto".*?Escribirme por WhatsApp</a>)',
                    lambda m: m[1] + f' <a class="boton claro" href="{html.escape(a.agenda)}">Reservar una hora</a>', t, flags=re.S)
+    t = re.sub(r'((?:href|src)=")((?!https?:)[^"?]+\.(?:css|js))(?:\?v=\w+)?"', version, t)
     if t != antes:
         archivo.write_text(t, encoding='utf-8')
         cambios += 1
