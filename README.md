@@ -7,8 +7,12 @@ Es un sitio estático, sin dependencias ni rastreadores. Se edita directamente y
 | Archivo | Para qué sirve |
 |---|---|
 | `index.html` | Textos y estructura |
-| `css/estilos.css` | Colores, tipografía y diseño |
+| `css/estilos.css` | Colores, tipografía y diseño de todas las páginas |
+| `css/portada.css` | Diseño propio de la portada |
 | `pro-gestion/` | Servicios de Pro Gestión |
+| `talleres/` | Los siete talleres |
+| `autodiagnostico/` | Las diez preguntas; las recomendaciones están en `js/autodiagnostico.js` |
+| `recursos/` | Artículos, plantillas y la ficha de talleres en PDF |
 | `proyectos/` | Fichas de Ema System y Trazia |
 | `js/lienzo.js` | Textos del Canvas según quién lo mira |
 | `img/` | Ícono, imagen para compartir y captura del juego |
@@ -22,3 +26,14 @@ Copia uno de los bloques `<li>` de la sección "Proyectos" en `index.html` y cam
 ## Si cambia el nombre de usuario o el dominio
 
 Los enlaces entre proyectos son relativos y siguen funcionando. Hay que buscar `mmendozamu.github.io` en las páginas `.html`, `sitemap.xml`, `robots.txt` y este archivo, y reemplazarlo.
+
+## Revisión de enlaces
+
+GitHub revisa los enlaces en cada cambio y todos los lunes (`.github/workflows/enlaces.yml`). Si uno se rompe, la revisión queda en rojo en la pestaña Actions.
+
+## Activar estadísticas o agenda
+
+```
+python3 .github/scripts/ajustes.py --estadisticas CODIGO_DE_CLOUDFLARE
+python3 .github/scripts/ajustes.py --agenda ENLACE_DE_GOOGLE_CALENDAR
+```

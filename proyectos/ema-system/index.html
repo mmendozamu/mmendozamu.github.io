@@ -22,14 +22,20 @@
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
-<header class="inicio ficha">
+<header class="barra">
   <div class="marco">
-    <nav class="ruta" aria-label="Principal"><a href="../../">Marcelo Mendoza</a> <a href="../../#servicios">Servicios</a> <a href="../../#proyectos">Proyectos</a> <a href="#contacto">Contacto</a></nav>
-    <h1>Ema System</h1>
-    <p class="frase">Un asistente de inteligencia artificial que calcula, cotiza, busca en documentos y prepara archivos, por voz o por escrito.</p>
-    <p class="estado">En uso propio, versión 1.4, hecha con Python</p>
+    <a class="marca" href="../../">Marcelo Mendoza</a>
+    <nav aria-label="Principal"><a href="../../talleres/">Talleres</a> <a href="../../pro-gestion/">Consultoría</a> <a href="../../#digital">Digital</a> <a href="../../recursos/">Recursos</a> <a href="#contacto">Contacto</a> <a href="../../#trayectoria">Trayectoria</a></nav>
+    <a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20contigo%20sobre%20" aria-label="Conversemos por WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Conversemos</a>
   </div>
 </header>
+<div class="inicio ficha">
+  <div class="marco">
+    <h1>Ema System</h1>
+    <p class="frase">Un asistente de inteligencia artificial que calcula, cotiza, busca en documentos y prepara archivos, por voz o por escrito.</p>
+    <p class="estado">En uso propio, hecha con Python</p>
+  </div>
+</div>
 
 <main id="contenido">
   <section class="marco bloque dos" aria-label="El problema y la solución">
@@ -38,9 +44,13 @@
   </section>
   <section class="marco vista" aria-label="Ema en pantalla">
       <figure>
-        <div class="captura" tabindex="0" role="region" aria-label="Captura de Ema System, se puede deslizar"><img src="../../img/ema-system.webp" width="1600" height="803" alt="Pantalla de Ema System con acciones rápidas como IVA, precio y margen, flujo de caja, agendar y cotizar, la conversación al centro y el uso de cada motor a la derecha"></div>
-        <figcaption>Ema funcionando en mi computador, en diciembre de 2026.</figcaption>
+        <div class="captura" tabindex="0" role="region" aria-label="Captura de Ema System, se puede deslizar"><img src="../../img/ema-system.webp" width="1600" height="782" alt="Pantalla de Ema System: a la izquierda la UF, el dólar y la UTM del día con acciones rápidas; al centro la conversación, y a la derecha los motores que usa"></div>
+        <figcaption>Ema funcionando en mi computador, el 27 de diciembre de 2026. La UF, el dólar y la UTM vienen del Banco Central, a través de mindicador.cl.</figcaption>
       </figure>
+      <div class="capturas">
+        <figure><img src="../../img/ema-uf.webp" width="1102" height="247" loading="lazy" alt="Conversación: «convierte 10 uf a pesos». Ema responde: 10,00 UF son $416.464, con la UF a $41.646,35 al 27 de diciembre de 2026"><figcaption>Le escribo como hablo y responde con el valor del día. También muestra qué función usó.</figcaption></figure>
+        <figure><img src="../../img/ema-clave.webp" width="760" height="790" loading="lazy" alt="Pantalla de bloqueo de Ema, con teclado numérico para una clave de seis dígitos"><figcaption>Se abre con una clave, porque trabaja con mis documentos.</figcaption></figure>
+      </div>
   </section>
   <section class="ema suelta" aria-labelledby="t-decide">
     <div class="marco">
@@ -62,7 +72,7 @@
           <li><strong>Reglas exactas</strong><span>IVA, márgenes, cotizaciones y flujo de caja. Los números los calcula Python, no la IA.</span></li>
           <li><strong>Mis documentos</strong><span>Busca la respuesta en una base revisada y muestra de qué archivo salió.</span></li>
           <li><strong>Modelo en el computador</strong><span>Entiende órdenes dichas con palabras de todos los días.</span></li>
-          <li><strong>Claude</strong><span>Paso opcional, para razonar a fondo. Tiene un tope de gasto diario y todavía no lo activo.</span></li>
+          <li><strong>IA en la nube</strong><span>Gemini, con un cupo gratis diario, para razonar a fondo. También puede usar Claude, que todavía no activo.</span></li>
         </ol>
       </figure>
     </div>
@@ -73,7 +83,7 @@
       <li><strong>Números confiables.</strong> Una IA puede equivocarse al sumar. Por eso los cálculos los hace un programa con reglas fijas.</li>
       <li><strong>Respuestas con respaldo.</strong> Cuando usa un documento, dice cuál es, y así se puede revisar.</li>
       <li><strong>Control de las personas.</strong> Pide confirmación antes de ejecutar acciones delicadas.</li>
-      <li><strong>Costo acotado.</strong> En los siete días que muestra la captura respondió 26 veces sin gastar en servicios de IA pagados.</li>
+      <li><strong>Costo acotado.</strong> En los siete días que muestra la captura respondió 119 veces: 93 con reglas exactas, 25 con el modelo del computador y una con Gemini. Ninguna tuvo costo.</li>
     </ul>
     <h2 class="sigue">En qué está hoy</h2>
     <p class="parrafo">La uso yo, en mi computador. El siguiente paso es probarla con pymes, partiendo por una sola tarea repetida y midiendo cuánto tiempo ahorra.</p>
@@ -82,7 +92,7 @@
     <div class="marco">
       <h2 id="t-contacto">¿Qué tarea repites todas las semanas?</h2>
       <p>Cuéntamela y vemos si conviene automatizarla, y también si no conviene.</p>
-      <p class="acciones"><a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20Ema%20System%20y%20me%20gustar%C3%ADa%20automatizar%20"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Escribirme por WhatsApp</a> <a href="https://www.linkedin.com/in/mendozamarcelo">LinkedIn</a> <a href="https://www.instagram.com/marcelomendozabiobio/">Instagram</a></p>
+      <p class="acciones"><a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20Ema%20System%20y%20me%20gustar%C3%ADa%20automatizar%20"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Escribirme por WhatsApp</a> <a class="boton claro" href="https://calendar.app.google/bbJz2wiqFJggZBwE7">Reservar una hora</a> <a href="https://www.linkedin.com/in/mendozamarcelo">LinkedIn</a> <a href="https://www.instagram.com/marcelomendozabiobio/">Instagram</a></p>
     </div>
   </section>
 </main>

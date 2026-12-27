@@ -17,108 +17,98 @@
 <link rel="icon" href="img/icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icono-180.png">
 <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/marcelo-mendoza.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/portada.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Marcelo Mendoza","telephone":"+56910213406","jobTitle":"Relator, mentor y consultor en innovación y emprendimiento","address":{"@type":"PostalAddress","addressRegion":"Biobío","addressCountry":"CL"},"sameAs":["https://www.linkedin.com/in/mendozamarcelo","https://www.instagram.com/marcelomendozabiobio/","https://github.com/mmendozamu"]}
+{"@context":"https://schema.org","@type":"Person","name":"Marcelo Mendoza","url":"https://mmendozamu.github.io/","image":"https://mmendozamu.github.io/img/marcelo-mendoza.webp","telephone":"+56910213406","jobTitle":"Relator, mentor y consultor en innovación y emprendimiento","address":{"@type":"PostalAddress","addressRegion":"Biobío","addressCountry":"CL"},"sameAs":["https://www.linkedin.com/in/mendozamarcelo","https://www.instagram.com/marcelomendozabiobio/","https://github.com/mmendozamu"]}
 </script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
-<header class="inicio">
+<header class="barra">
   <div class="marco">
-    <h1>Marcelo Mendoza</h1>
-    <p class="frase">Ayudo a emprendedores, pymes e instituciones a pasar de la idea a la acción, con talleres, consultoría y soluciones digitales hechas con inteligencia artificial.</p>
-    <nav aria-label="Principal">
-      <a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20contigo%20sobre%20" aria-label="Conversemos por WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Conversemos</a>
-      <a href="#servicios">Servicios</a>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#trayectoria">Trayectoria</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
+    <a class="marca" href="./">Marcelo Mendoza</a>
+    <nav aria-label="Principal"><a href="talleres/">Talleres</a> <a href="pro-gestion/">Consultoría</a> <a href="#digital">Digital</a> <a href="recursos/">Recursos</a> <a href="#contacto">Contacto</a> <a href="#trayectoria">Trayectoria</a></nav>
+    <a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20contigo%20sobre%20" aria-label="Conversemos por WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Conversemos</a>
   </div>
 </header>
-
 <main id="contenido">
-  <section class="marco lienzo-seccion" aria-labelledby="t-lienzo">
-    <h2 id="t-lienzo">Mi propio modelo, en una lámina</h2>
-    <p class="intro">Este es mi Canvas, el mismo lienzo de nueve bloques que uso para ordenar un negocio. Elige quién eres y mira cómo cambia.</p>
-    <div class="elegir" role="group" aria-label="Ver el lienzo para" hidden>
+  <section class="hero">
+    <div class="marco">
+      <div class="dice">
+        <h1>De la idea a&nbsp;la&nbsp;acción</h1>
+        <p class="frase">Soy Marcelo Mendoza, relator, mentor y consultor en innovación y emprendimiento. Trabajo con emprendedores, pymes e instituciones del Biobío.</p>
+        <p class="acciones"><a class="boton" href="#caminos">Ver cómo te puedo ayudar</a> <a href="autodiagnostico/">Revisar mi negocio en tres minutos</a></p>
+      </div>
+      <img class="retrato" src="img/marcelo-mendoza.webp" width="580" height="667" alt="Marcelo Mendoza">
+    </div>
+  </section>
+
+  <section id="servicios" aria-label="En qué te puedo ayudar">
+    <div class="caminos" id="caminos">
+      <article class="uno"><h2>Talleres y mentoría</h2><p>Para un grupo, un programa o una persona que está emprendiendo.</p><ul><li>Inteligencia artificial para negocios</li><li>Innovación y modelos de negocio</li><li>Marketing digital y fondos públicos</li></ul><p class="acciones"><a class="boton oscuro" href="talleres/">Ver los siete talleres</a></p></article>
+      <article class="dos-c" id="pro-gestion"><h2>Consultoría para pymes</h2><p>Con Pro&nbsp;Gestión, mi servicio de consultoría empresarial. Trabajas conmigo o con un equipo que yo coordino.</p><ul><li>Planificación, procesos y costos</li><li>Formulación de proyectos</li><li>Trámites, marca y formalización</li></ul><p class="acciones"><a class="boton oscuro" href="pro-gestion/">Ver los 23 servicios</a></p></article>
+      <article class="tres" id="digital"><h2>Soluciones digitales</h2><p>Para dejar de repetir tareas y vender mejor por internet.</p><ul><li>Páginas web y tiendas en línea</li><li>Automatizaciones y paneles de gestión</li><li>Agentes de inteligencia artificial</li></ul><p class="acciones"><a class="boton" href="proyectos/ema-system/">Conocer a Ema, mi agente</a></p></article>
+    </div>
+  </section>
+
+  <section class="tablero" id="canvas" aria-labelledby="t-lienzo">
+    <div class="marco">
+      <h2 id="t-lienzo">Mi propio modelo, en una lámina</h2>
+      <p class="intro">Es el mismo Canvas que uso para ordenar un negocio. Elige quién eres y mira cómo cambia. Cada bloque te lleva a su sección.</p>
+      <div class="elegir" role="group" aria-label="Ver el lienzo para" hidden>
       <button type="button" data-ver="todos" aria-pressed="true">Todos</button>
       <button type="button" data-ver="emprende" aria-pressed="false">Emprendedores</button>
       <button type="button" data-ver="pyme" aria-pressed="false">Pymes</button>
       <button type="button" data-ver="institucion" aria-pressed="false">Instituciones</button>
     </div>
-    <div class="lienzo" id="lienzo">
-      <section class="valor"><h3>Lo que te llevas <small>Propuesta de valor</small></h3><p data-b="valor">Oportunidades claras, un modelo de negocio ordenado y un primer paso que puedas dar de verdad.</p></section>
-      <section class="quien"><h3>Para quién <small>Segmentos de clientes</small></h3><p data-b="quien">Emprendedores, pymes e instituciones que quieren ordenar, hacer crecer o digitalizar su trabajo.</p></section>
-      <section class="hago"><h3>Qué hago <small>Actividades clave</small></h3><p data-b="hago">Talleres, planificación, proyectos, páginas web, automatizaciones y agentes de IA.</p></section>
-      <section class="como"><h3>Cómo trabajamos <small>Relación con clientes</small></h3><p data-b="como">Cerca y en simple: escucho, propongo y avanzamos juntos.</p></section>
-      <section class="conque"><h3>Con qué <small>Recursos clave</small></h3><p data-b="conque">Metodologías ágiles, matrices propias e inteligencia artificial generativa.</p></section>
-      <section class="donde"><h3>Dónde encontrarnos <small>Canales</small></h3><p>En persona en el Biobío, o por WhatsApp, LinkedIn e Instagram.</p></section>
-      <section class="socios"><h3>Con quiénes sumo fuerzas <small>Socios clave</small></h3><p>Municipios, universidades, consultoras, OTEC e incubadoras.</p></section>
-      <section class="costos"><h3>Lo que invierto <small>Estructura de costos</small></h3><p>Preparación, tiempo contigo y herramientas digitales al día.</p></section>
-      <section class="ingresos"><h3>Cómo se cobra <small>Fuentes de ingresos</small></h3><p>Por hora, por taller o por proyecto, según el alcance que definamos.</p></section>
+      <div class="lienzo" id="lienzo">
+        <section class="valor"><h3>Lo que te llevas <small>Propuesta de valor</small></h3><p data-b="valor">Oportunidades claras, un modelo de negocio ordenado y un primer paso que puedas dar de verdad.</p><p class="acciones"><a class="boton oscuro con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20contigo%20sobre%20" aria-label="Conversemos por WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Conversemos</a></p></section>
+        <section class="quien"><h3><a href="#caminos">Para quién</a> <small>Segmentos de clientes</small></h3><p data-b="quien">Emprendedores, pymes e instituciones que quieren ordenar, hacer crecer o digitalizar su trabajo.</p><span class="ir" aria-hidden="true">Elegir mi caso</span></section>
+        <section class="hago"><h3><a href="pro-gestion/">Qué hago</a> <small>Actividades clave</small></h3><p data-b="hago">Talleres, planificación, proyectos, páginas web, automatizaciones y agentes de IA.</p><span class="ir" aria-hidden="true">Ver servicios</span></section>
+        <section class="como"><h3><a href="#metodo">Cómo trabajamos</a> <small>Relación con clientes</small></h3><p data-b="como">Cerca y en simple: escucho, propongo y avanzamos juntos.</p><span class="ir" aria-hidden="true">Ver el método</span></section>
+        <section class="conque"><h3><a href="#proyectos">Con qué</a> <small>Recursos clave</small></h3><p data-b="conque">Metodologías ágiles, matrices propias e inteligencia artificial generativa.</p><span class="ir" aria-hidden="true">Ver proyectos</span></section>
+        <section class="donde"><h3><a href="#contacto">Dónde encontrarnos</a> <small>Canales</small></h3><p>En persona en el Biobío, o por WhatsApp, LinkedIn e Instagram.</p><span class="ir" aria-hidden="true">Escribirme</span></section>
+        <section class="socios"><h3><a href="#trayectoria">Con quiénes sumo fuerzas</a> <small>Socios clave</small></h3><p>Municipios, universidades, consultoras, OTEC e incubadoras.</p><span class="ir" aria-hidden="true">Ver trayectoria</span></section>
+        <section class="costos"><h3><a href="recursos/">Lo que invierto</a> <small>Estructura de costos</small></h3><p>Preparación, tiempo contigo y herramientas digitales al día.</p><span class="ir" aria-hidden="true">Recursos gratis</span></section>
+        <section class="ingresos"><h3><a href="#contacto">Cómo se cobra</a> <small>Fuentes de ingresos</small></h3><p>Por hora, por taller o por proyecto, según el alcance que definamos.</p><span class="ir" aria-hidden="true">Pedir una cotización</span></section>
+      </div>
+      <p class="aviso" id="aviso" role="status"></p>
     </div>
-    <p class="aviso" id="aviso" role="status"></p>
   </section>
 
-  <section class="marco servicios" id="servicios" aria-labelledby="t-servicios">
-    <h2 id="t-servicios">En qué te puedo ayudar</h2>
-    <dl>
-      <div><dt>Talleres y mentoría</dt><dd>Relatorías de innovación, emprendimiento y negocios. Mentoría para validar una idea, ajustar el modelo de negocio o aprender a usar la inteligencia artificial en el trabajo.</dd></div>
-      <div><dt>Estrategia y gestión</dt><dd>Formulación de proyectos, planificación estratégica, procesos, matrices de trabajo, y análisis y desarrollo de negocios, con metodologías ágiles.</dd></div>
-      <div><dt>Desarrollo digital con IA generativa</dt><dd>Páginas web, tiendas e-commerce, plantillas y paneles de gestión. Uso la IA para construir más rápido, y reviso y pruebo antes de entregar.</dd></div>
-      <div><dt>Automatizaciones y agentes de IA</dt><dd>Asistentes que responden consultas, agendan reuniones, preparan cotizaciones u ordenan información, para que dediques tu tiempo a lo importante.</dd></div>
-    </dl>
-    <div class="metodo">
-      <h3>Así trabajo, paso a paso</h3>
-      <p class="intro">Uso la misma ruta en un taller, una consultoría o un proyecto digital. Al evaluar, lo aprendido vuelve al comienzo: eso es mejora continua.</p>
-      <ol>
+  <section class="marco ruta-a" id="metodo" aria-labelledby="t-metodo">
+    <h2 id="t-metodo">Así trabajo, paso a paso</h2>
+    <p class="intro">Uso la misma ruta en un taller, una consultoría o un proyecto digital. Al evaluar, lo aprendido vuelve al comienzo: eso es mejora continua.</p>
+    <div class="metodo"><ol>
         <li><strong>Diagnosticar</strong><span>Entender qué pasa hoy y qué necesitas resolver.</span></li>
         <li><strong>Diseñar</strong><span>Definir la solución, los pasos y cómo sabremos si funciona.</span></li>
         <li><strong>Implementar</strong><span>Ponerla en marcha contigo y con tu equipo.</span></li>
         <li><strong>Evaluar</strong><span>Comparar los resultados con lo que buscábamos.</span></li>
         <li><strong>Mejorar</strong><span>Ajustar y volver a empezar desde un mejor punto.</span></li>
-      </ol>
-    </div>
+      </ol></div>
   </section>
 
-  <section class="marco consultora" id="pro-gestion" aria-labelledby="t-pro">
-    <h2 id="t-pro">Pro&nbsp;Gestión | Management &amp;&nbsp;Services</h2>
-    <p>Es mi servicio de consultoría empresarial. Reúne 23 servicios: trámites, planificación, páginas web, diseño, talleres y apoyo por horas.</p>
-    <p>Puedes trabajar directamente conmigo, como profesional independiente. Si el proyecto necesita más manos, lo desarrollamos como agencia: yo coordino a los especialistas y tú tienes un solo contacto.</p>
-    <p class="acciones"><a class="boton oscuro" href="pro-gestion/">Ver los servicios</a></p>
-  </section>
-
-  <section class="ema" aria-labelledby="t-ema">
+  <section class="invita" aria-labelledby="t-auto">
     <div class="marco">
       <div>
-        <h2 id="t-ema">Ema System, mi asistente de inteligencia artificial</h2>
-        <p>La construí para mi propio trabajo de consultoría. Le hablo o le escribo, y Ema calcula, cotiza, busca en mis documentos y prepara archivos en Word y Excel.</p>
-        <p>Funciona en mi computador y me pide confirmación antes de ejecutar acciones delicadas. Hoy la uso yo, y el siguiente paso es probarla con pymes.</p>
-        <p class="estado">En uso propio, versión 1.4, hecha con Python</p>
-        <p class="acciones"><a class="boton" href="proyectos/ema-system/">Conocer a Ema</a></p>
+        <h2 id="t-auto">¿Cómo está tu negocio hoy?</h2>
+        <p>Diez preguntas, unos tres minutos. Terminas con tu puntaje y tres pasos para partir. No guarda tus datos.</p>
       </div>
-      <figure>
-        <div class="captura" tabindex="0" role="region" aria-label="Captura de Ema System, se puede deslizar"><img src="img/ema-system.webp" width="1600" height="803" alt="Pantalla de Ema System con acciones rápidas como IVA, precio y margen, flujo de caja, agendar y cotizar, la conversación al centro y el uso de cada motor a la derecha"></div>
-        <figcaption>Ema funcionando en mi computador, en diciembre de 2026.</figcaption>
-      </figure>
+      <p class="acciones"><a class="boton oscuro" href="autodiagnostico/">Hacer el autodiagnóstico</a></p>
     </div>
   </section>
 
   <section class="proyectos" id="proyectos" aria-labelledby="t-proyectos">
     <div class="marco">
-      <h2 id="t-proyectos">Otros proyectos que he creado</h2>
-      <article class="destacado">
-        <a class="foto" href="asedio-estelar/" tabindex="-1" aria-hidden="true"><img src="img/asedio-estelar.png" width="672" height="768" alt=""></a>
-        <div>
-          <h3>Asedio Estelar</h3>
-          <p>Un juego arcade a la antigua: cinco filas de naves, cuatro búnkeres y poca paciencia. Se instala en el celular o el computador y funciona sin internet.</p>
-          <p class="estado">Disponible, hecho con JavaScript</p>
-          <p class="acciones"><a class="boton oscuro" href="asedio-estelar/">Jugar ahora</a> <a href="https://github.com/mmendozamu/asedio-estelar">Ver el código</a></p>
-        </div>
-      </article>
+      <h2 id="t-proyectos">Lo que he construido</h2>
+      <div class="ema-a">
+        <div class="captura" tabindex="0" role="region" aria-label="Captura de Ema System, se puede deslizar"><img src="img/ema-system.webp" width="1600" height="782" loading="lazy" alt="Pantalla de Ema System: a la izquierda la UF, el dólar y la UTM del día con acciones rápidas; al centro la conversación, y a la derecha los motores que usa"></div>
+        <div><h3>Ema System</h3><p>Mi asistente de inteligencia artificial. Le hablo o le escribo, y Ema calcula, cotiza, busca en mis documentos y prepara archivos en Word y Excel. Me pide confirmación antes de ejecutar acciones delicadas.</p><p class="estado">En uso propio, hecha con Python</p><p class="acciones"><a class="boton oscuro" href="proyectos/ema-system/">Conocer a Ema</a></p></div>
+      </div>
       <ul class="lista">
+        <li><h3>Asedio Estelar</h3><p>Un juego arcade a la antigua: cinco filas de naves, cuatro búnkeres y poca paciencia. Funciona sin internet.</p><p class="estado">Disponible, con JavaScript. <a href="asedio-estelar/">Jugar</a> o <a href="https://github.com/mmendozamu/asedio-estelar">ver el código</a></p></li>
         <li><h3>Matriz de mentoría</h3><p>Diagnostica un emprendimiento por bloques, le pone puntaje a su madurez y termina en un plan de acción.</p><p class="estado">Disponible. <a href="https://claude.ai/artifact/NeoGDkyW5x2S8o55UFpQ9z">Abrir la matriz</a></p></li>
         <li><h3>Asistente de WhatsApp</h3><p>Responde consultas, toma datos de contacto y propone reuniones en horarios realmente libres.</p><p class="estado">En puesta en marcha, con n8n y la API de WhatsApp</p></li>
         <li><h3>Panel de licitaciones</h3><p>Encuentra oportunidades en Mercado Público, ordena prospectos y ayuda a hacer seguimiento.</p><p class="estado">En uso propio, con Google Sheets y Apps Script</p></li>
@@ -131,8 +121,8 @@
   </section>
 
   <section class="marco trayectoria" id="trayectoria" aria-labelledby="t-trayectoria">
-    <h2 id="t-trayectoria">Trabajo en terreno, en el Biobío</h2>
-    <p class="intro">He acompañado a 170 personas en talleres y relatorías. Buena parte de ese trabajo ha sido con oficinas de fomento productivo, para fortalecer las capacidades de emprendedores y pymes.</p>
+    <h2 id="t-trayectoria">170 personas acompañadas en talleres y relatorías</h2>
+    <p class="intro">Buena parte de ese trabajo ha sido en terreno, en el Biobío, con oficinas de fomento productivo, para fortalecer las capacidades de emprendedores y pymes.</p>
     <div class="comunas">
       <div><h3>Instituto Tecnológico UCSC</h3><p class="estado">2025 y 2026</p><p>Docencia en relatoría para emprendedores de <strong>San Pedro de la Paz</strong> y <strong>Talcahuano</strong>. También mentoría personalizada a una emprendedora del taller de mujeres de la Municipalidad de <strong>Concepción</strong>.</p></div>
       <div><h3>Direxiona Limitada</h3><p class="estado">2026</p><p>Relator de innovación y emprendimiento en <strong>Los Ángeles</strong>, con el taller Innovación Aplicada a los Negocios, del programa municipal Potencia tu Emprendimiento.</p></div>
@@ -164,7 +154,7 @@
     <div class="marco">
       <h2 id="t-contacto">¿Tienes un taller, un equipo o una idea dando vueltas?</h2>
       <p>Escríbeme y lo vemos. Con dos o tres líneas me basta para orientarte.</p>
-      <p class="acciones"><a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20contigo%20sobre%20"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Escribirme por WhatsApp</a> <a href="https://www.linkedin.com/in/mendozamarcelo">LinkedIn</a> <a href="https://www.instagram.com/marcelomendozabiobio/">Instagram</a> <a href="https://github.com/mmendozamu">GitHub</a></p>
+      <p class="acciones"><a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20contigo%20sobre%20"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Escribirme por WhatsApp</a> <a class="boton claro" href="https://calendar.app.google/bbJz2wiqFJggZBwE7">Reservar una hora</a> <a href="https://www.linkedin.com/in/mendozamarcelo">LinkedIn</a> <a href="https://www.instagram.com/marcelomendozabiobio/">Instagram</a> <a href="https://github.com/mmendozamu">GitHub</a></p>
     </div>
   </section>
 </main>

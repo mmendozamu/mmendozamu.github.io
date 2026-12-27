@@ -1,0 +1,65 @@
+/* Portada: presentación, tres caminos y Canvas */
+.hero{background:var(--azul);color:var(--blanco);overflow:hidden}
+.hero .marco{display:grid;gap:2.5rem;align-items:end}
+.dice{padding-block:clamp(2.75rem,7vw,6rem) 0}
+.hero h1{font-size:clamp(3.1rem,1.2rem + 8vw,7rem);font-weight:850;font-stretch:125%;line-height:.93;letter-spacing:-.03em}
+.hero .frase{max-width:36ch;font-size:clamp(1.15rem,1rem + .7vw,1.45rem)}
+.hero .acciones a:not(.boton){color:var(--blanco)}
+.retrato{justify-self:center;width:min(19rem,80%);aspect-ratio:580/667;object-fit:cover;border:solid var(--oro);border-width:.7rem .7rem 0;border-radius:50% 50% 0 0/44% 44% 0 0}
+@media(min-width:56rem){.hero .marco{grid-template-columns:1fr 24rem;gap:3rem}.dice{padding-bottom:clamp(3.5rem,7vw,6rem)}.retrato{width:100%}}
+.caminos{display:grid}
+.caminos article{padding:clamp(2.25rem,4vw,3.5rem) max(1.25rem,calc((100vw - 72rem)/2));display:flex;flex-direction:column}
+.caminos h2{font-size:clamp(1.6rem,1.2rem + 1.3vw,2.15rem);max-width:14ch}
+.caminos p{margin-top:.75rem;max-width:36ch}
+.caminos ul{list-style:none;padding:0;margin-top:1.25rem}
+.caminos li{padding-block:.55rem;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent)}
+.caminos .acciones{margin-top:auto!important;padding-top:1.5rem}
+.uno{background:var(--oro)}.dos-c{background:var(--cielo)}.tres{background:var(--tinta);color:var(--blanco)}
+@media(min-width:62rem){.caminos{grid-template-columns:1fr 1fr 1fr}.caminos article{padding-inline:clamp(1.5rem,2.6vw,2.75rem)}.uno{padding-left:max(1.25rem,calc((100vw - 72rem)/2))!important}.tres{padding-right:max(1.25rem,calc((100vw - 72rem)/2))!important}}
+.ruta-a{padding-top:clamp(3.5rem,8vw,6rem)}.ruta-a .metodo{margin-top:0}
+.uno,.dos-c,.tres{scroll-margin-top:0}
+.ema-a{margin-top:2rem;display:grid;gap:1.5rem 3rem;align-items:center}
+.ema-a>*{min-width:0}
+.ema-a h3{font-size:1.75rem;font-stretch:112%}
+.ema-a p{margin-top:.5rem;max-width:46ch}
+@media(min-width:56rem){.ema-a{grid-template-columns:1.5fr 1fr}}
+@media(min-width:62rem){.lista{grid-template-columns:repeat(4,1fr);column-gap:2.5rem}}
+.lista{border-top:2px solid var(--azul);padding-top:1.75rem}
+.trayectoria h2{max-width:20ch}
+
+/* El Canvas, con cada bloque como puerta de entrada */
+.tablero{background:var(--azul);color:var(--blanco);padding-block:clamp(3.5rem,7vw,5.5rem) clamp(1.5rem,3vw,2.5rem)}
+.tablero .marco{width:min(100% - 1.5rem,84rem)}
+.tablero h2,.tablero .intro,.tablero .elegir{margin-inline:.5rem}
+.tablero .intro{color:#dfe8f3;max-width:60ch}
+.tablero .elegir button{background:transparent;color:var(--blanco);border-color:#8fa8c6}
+.tablero .elegir button:hover{border-color:var(--blanco)}
+.tablero .elegir button[aria-pressed=true]{background:var(--blanco);color:var(--azul);border-color:var(--blanco)}
+.tablero .lienzo{border:0;gap:clamp(.35rem,.7vw,.6rem);background:none;color:var(--tinta)}
+.tablero .lienzo>section{position:relative;display:flex;flex-direction:column;padding:1rem 1.05rem 1.1rem}
+.tablero .lienzo h3{font-size:1.15rem;font-stretch:106%;line-height:1.2}
+.tablero .lienzo h3 a{text-decoration:none;color:inherit}
+.tablero .lienzo h3 a::after{content:"";position:absolute;inset:0}
+.tablero .lienzo h3 a:focus-visible{outline:0}
+.tablero .lienzo h3 a:focus-visible::after{outline:3px solid var(--oro);outline-offset:2px}
+.tablero .lienzo small{margin-top:.15rem;font-stretch:100%}
+.tablero .ir{margin-top:auto;padding-top:.7rem;font-weight:700;color:var(--azul);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.tablero .lienzo>section:not(.valor):hover{background:var(--cielo)}
+.tablero .lienzo>.valor{justify-content:center;padding:1.6rem 1.35rem 1.75rem}
+.tablero .valor h3{font-size:1.35rem}
+.tablero .valor p[data-b]{font-size:clamp(1.35rem,1.1rem + .9vw,1.75rem);line-height:1.28;font-weight:700;text-wrap:pretty}
+@media(max-width:39.99rem){
+  .tablero .lienzo{grid-template-columns:1fr 1fr}
+  .tablero .lienzo>.valor{grid-column:1/-1}
+  .tablero .lienzo>section:not(.valor){padding:.85rem .85rem .95rem}
+  .tablero .lienzo>section:not(.valor) p{font-size:.95rem;line-height:1.4}
+  .tablero .lienzo>section:not(.valor) h3{font-size:1.06rem}
+}
+@media(min-width:40rem) and (max-width:61.99rem){.tablero .lienzo .socios{grid-column:auto}}
+@media(min-width:62rem){
+  .tablero .lienzo{grid-template-columns:repeat(26,minmax(0,1fr));grid-template-areas:"s s s s h h h h h v v v v v v v v c c c c c q q q q" "s s s s k k k k k v v v v v v v v d d d d d q q q q" "l l l l l l l l l l l l l f f f f f f f f f f f f f"}
+  .tablero .lienzo>section{min-height:13rem}
+  .tablero .lienzo>.costos,.tablero .lienzo>.ingresos{display:grid;grid-template-columns:auto 1fr auto;gap:0 1.75rem;align-items:center;min-height:0}
+  .tablero .costos p,.tablero .ingresos p{margin:0}
+  .tablero .costos .ir,.tablero .ingresos .ir{margin:0;padding:0}
+}

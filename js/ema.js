@@ -4,7 +4,7 @@
     'Lo resuelve en el paso 1. Son $297.500: $250.000 netos más $47.500 de IVA.',
     'Lo resuelve en el paso 2. Busca en los documentos y muestra de qué archivo salió la respuesta.',
     'Lo resuelve en el paso 3. Reconoce que pides una cotización, aunque no uses la orden exacta.',
-    'Le tocaría al paso 4, que todavía no activo. Aquí hay que leer, comparar y razonar a fondo.'
+    'Lo resuelve en el paso 4. Aquí hay que leer, comparar y razonar a fondo, así que le pide ayuda a la IA en la nube.'
   ];
   const grupo = document.querySelector('.ordenes');
   const pasos = [...document.querySelectorAll('#pasos li')];
