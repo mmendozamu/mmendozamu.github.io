@@ -1,15 +1,15 @@
 /* Portada: presentación, tres caminos y Canvas */
 .hero{background:var(--azul);color:var(--blanco);overflow:hidden}
 .hero .marco{display:grid;gap:2.5rem;align-items:end}
-.dice{padding-block:clamp(2.75rem,7vw,6rem) 0}
+.dice{padding-block:clamp(2.25rem,5vw,4.25rem) 0}
 .hero h1{font-size:clamp(3.1rem,1.2rem + 8vw,7rem);font-weight:850;font-stretch:125%;line-height:.93;letter-spacing:-.03em}
 .hero .frase{max-width:36ch;font-size:clamp(1.15rem,1rem + .7vw,1.45rem)}
 .hero .acciones a:not(.boton){color:var(--blanco)}
 .retrato{order:-1;justify-self:start;width:9.5rem;margin:2.25rem 0 -4rem;aspect-ratio:1;object-fit:cover;object-position:50% 38%;border:.4rem solid var(--oro);border-radius:50%}
 .dice{padding-bottom:2.75rem}
-@media(min-width:56rem){.hero .marco{grid-template-columns:minmax(0,1fr) clamp(15rem,31vw,25rem);gap:3rem;align-items:center}.dice{padding-bottom:clamp(3.5rem,7vw,6rem)}.retrato{order:0;width:100%;margin:0;border-width:.7rem}}
+@media(min-width:56rem){.hero .marco{grid-template-columns:minmax(0,1fr) clamp(15rem,31vw,25rem);gap:3rem;align-items:center}.dice{padding-bottom:clamp(2.75rem,5vw,4.25rem)}.retrato{order:0;width:100%;margin:0;border-width:.7rem}}
 .caminos{display:grid}
-.caminos article{padding:clamp(2.25rem,4vw,3.5rem) max(1.25rem,calc((100vw - 72rem)/2));display:flex;flex-direction:column}
+.caminos article{padding:clamp(2rem,3.3vw,2.75rem) max(1.25rem,calc((100vw - 72rem)/2));display:flex;flex-direction:column}
 .caminos h2{font-size:clamp(1.6rem,1.2rem + 1.3vw,2.15rem);max-width:14ch}
 .caminos p{margin-top:.75rem;max-width:36ch}
 .caminos ul{list-style:none;padding:0;margin-top:1.25rem}
@@ -17,7 +17,7 @@
 .caminos .acciones{margin-top:auto!important;padding-top:1.5rem}
 .uno{background:var(--oro)}.dos-c{background:var(--cielo)}.tres{background:var(--tinta);color:var(--blanco)}
 @media(min-width:62rem){.caminos{grid-template-columns:1fr 1fr 1fr}.caminos article{padding-inline:clamp(1.5rem,2.6vw,2.75rem)}.uno{padding-left:max(1.25rem,calc((100vw - 72rem)/2))!important}.tres{padding-right:max(1.25rem,calc((100vw - 72rem)/2))!important}}
-.ruta-a{padding-top:clamp(3.5rem,8vw,6rem)}.ruta-a .metodo{margin-top:0}
+.ruta-a{padding-top:clamp(2.5rem,5.5vw,4.25rem)}.ruta-a .metodo{margin-top:0}
 .uno,.dos-c,.tres{scroll-margin-top:0}
 .ema-a{margin-top:2rem;display:grid;gap:1.5rem 3rem;align-items:center}
 .ema-a>*{min-width:0}
@@ -29,9 +29,9 @@
 .trayectoria h2{max-width:20ch}
 
 /* El Canvas, con cada bloque como puerta de entrada */
-.tablero{background:var(--azul);color:var(--blanco);padding-block:clamp(3.5rem,7vw,5.5rem) clamp(1.5rem,3vw,2.5rem)}
-.tablero .marco{width:min(100% - 1.5rem,84rem)}
-.tablero h2,.tablero .intro,.tablero .elegir{margin-inline:.5rem}
+.tablero{background:var(--azul);color:var(--blanco);padding-block:clamp(2.5rem,5vw,4rem) clamp(1.25rem,2.5vw,2rem)}
+@media(max-width:61.99rem){.tablero .marco{width:min(100% - 1.5rem,72rem)}}
+@media(max-width:61.99rem){.tablero h2,.tablero .intro,.tablero .elegir{margin-inline:.5rem}}
 .tablero .intro{color:#dfe8f3;max-width:60ch}
 .tablero .elegir button{background:transparent;color:var(--blanco);border-color:#8fa8c6}
 .tablero .elegir button:hover{border-color:var(--blanco)}
