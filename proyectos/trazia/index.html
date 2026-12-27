@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trazia | Marcelo Mendoza</title>
+<meta name="description" content="Plataforma que reúne en un solo lugar el inventario, las alertas y las compras de una empresa. Desarrollada por Marcelo Mendoza en su proyecto de título.">
+<meta name="theme-color" content="#1F3A5F">
+<link rel="canonical" href="https://mmendozamu.github.io/proyectos/trazia/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Trazia | Marcelo Mendoza">
+<meta property="og:description" content="Plataforma que reúne en un solo lugar el inventario, las alertas y las compras de una empresa. Desarrollada por Marcelo Mendoza en su proyecto de título.">
+<meta property="og:url" content="https://mmendozamu.github.io/proyectos/trazia/">
+<meta property="og:image" content="https://mmendozamu.github.io/img/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/icono-180.png">
+<link rel="preload" href="../../fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="inicio ficha">
+  <div class="marco">
+    <nav class="ruta" aria-label="Principal"><a href="../../">Marcelo Mendoza</a> <a href="../../#servicios">Servicios</a> <a href="../../#proyectos">Proyectos</a> <a href="#contacto">Contacto</a></nav>
+    <h1>Trazia</h1>
+    <p class="frase">Una plataforma que reúne en un solo lugar el inventario, las alertas y las compras de una empresa.</p>
+    <p class="estado">Proyecto de título, hecho con Python, Streamlit y SQLite</p>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="marco bloque dos" aria-label="El problema y la solución">
+    <div><h2>El problema</h2><p>En una embotelladora, los datos del inventario estaban repartidos entre el sistema de gestión y una planilla antigua. Había que revisar dos fuentes para saber qué quedaba y qué había que pedir.</p></div>
+    <div><h2>Lo que hice</h2><p>Diseñé Trazia para juntar esa información en una sola pantalla. No reemplaza el sistema que la empresa ya usa: lo complementa donde le faltaba.</p></div>
+  </section>
+  <section class="proyectos" aria-labelledby="t-demo">
+    <div class="marco demo">
+      <div>
+        <h2 id="t-demo">Prueba la idea</h2>
+        <p class="intro">Suma o resta stock y mira cómo cambia el estado de cada producto.</p>
+        <p class="alerta" id="alerta" role="status"></p>
+        <p class="estado">Demostración simplificada, con productos y cantidades inventados. No es la plataforma original.</p>
+      </div>
+      <ul class="stock" id="stock"><li>Para usar la demostración, activa JavaScript en tu navegador.</li></ul>
+    </div>
+  </section>
+  <section class="marco bloque" aria-labelledby="t-incluye">
+    <h2 id="t-incluye">Qué incluye</h2>
+    <ul class="claro">
+      <li><strong>Panel principal.</strong> Indicadores y alertas en una sola vista.</li>
+      <li><strong>Inventario.</strong> Stock, estados, punto de reorden y valorización, con búsqueda compatible con lector de código de barras.</li>
+      <li><strong>Compras y proveedores.</strong> Órdenes de compra, evaluación de proveedores y reabastecimiento.</li>
+      <li><strong>Control de accesos.</strong> Ingreso y salida de camiones.</li>
+      <li><strong>Configuración.</strong> Parámetros, usuarios y manual.</li>
+    </ul>
+    <h2 class="sigue">Cómo llegué a la solución</h2>
+    <p class="parrafo">Trabajé con Design Thinking, en terreno y con las personas que iban a usarla. Fueron ocho visitas entre abril y julio de 2026, 22 ideas evaluadas y tres versiones corregidas con sus comentarios. Un ejemplo: saqué el módulo de transporte porque la empresa no tiene flota propia.</p>
+    <h2 class="sigue">Hasta dónde llegó</h2>
+    <p class="parrafo">Quedó un prototipo estable, la versión 1.2.1. Las metas de mejora se definieron para un piloto, así que aquí no muestro ahorros ni porcentajes como si ya se hubieran logrado.</p>
+  </section>
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+    <div class="marco">
+      <h2 id="t-contacto">¿Tu inventario vive en más de una planilla?</h2>
+      <p>Cuéntame cómo lo llevas hoy y vemos por dónde partir.</p>
+      <p class="acciones"><a class="boton" href="https://wa.me/56910213406">Escribirme por WhatsApp</a> <a href="https://www.linkedin.com/in/mendozamarcelo">LinkedIn</a> <a href="https://www.instagram.com/marcelomendozabiobio/">Instagram</a></p>
+      <p class="numero">WhatsApp: +56 9 1021 3406</p>
+    </div>
+  </section>
+</main>
+
+<footer class="marco pie">
+  <p>Marcelo Mendoza, Región del Biobío, Chile.</p>
+  <p><a href="../../">Volver a la portada</a></p>
+</footer>
+<script src="../../js/trazia.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ema System | Marcelo Mendoza</title>
+<meta name="description" content="Asistente de inteligencia artificial que calcula, cotiza, busca en documentos y prepara archivos en Word y Excel. Creada por Marcelo Mendoza.">
+<meta name="theme-color" content="#1F3A5F">
+<link rel="canonical" href="https://mmendozamu.github.io/proyectos/ema-system/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Ema System | Marcelo Mendoza">
+<meta property="og:description" content="Asistente de inteligencia artificial que calcula, cotiza, busca en documentos y prepara archivos en Word y Excel. Creada por Marcelo Mendoza.">
+<meta property="og:url" content="https://mmendozamu.github.io/proyectos/ema-system/">
+<meta property="og:image" content="https://mmendozamu.github.io/img/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/icono-180.png">
+<link rel="preload" href="../../fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="inicio ficha">
+  <div class="marco">
+    <nav class="ruta" aria-label="Principal"><a href="../../">Marcelo Mendoza</a> <a href="../../#servicios">Servicios</a> <a href="../../#proyectos">Proyectos</a> <a href="#contacto">Contacto</a></nav>
+    <h1>Ema System</h1>
+    <p class="frase">Un asistente de inteligencia artificial que calcula, cotiza, busca en documentos y prepara archivos, por voz o por escrito.</p>
+    <p class="estado">En uso propio, versión 1.4, hecha con Python</p>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="marco bloque dos" aria-label="El problema y la solución">
+    <div><h2>El problema</h2><p>Cotizar, sacar el IVA, buscar un documento y volver a escribir lo mismo son tareas cortas. Juntas se llevan buena parte del día de un consultor o de una pyme.</p></div>
+    <div><h2>Lo que hice</h2><p>Construí a Ema para mi propio trabajo de consultoría. Le hablo o le escribo, y ella hace el cálculo, encuentra el dato o deja listo el archivo en Word o Excel.</p></div>
+  </section>
+  <section class="marco vista" aria-label="Ema en pantalla">
+      <figure>
+        <div class="captura" tabindex="0" role="region" aria-label="Captura de Ema System, se puede deslizar"><img src="../../img/ema-system.webp" width="1600" height="803" alt="Pantalla de Ema System con acciones rápidas como IVA, precio y margen, flujo de caja, agendar y cotizar, la conversación al centro y el uso de cada motor a la derecha"></div>
+        <figcaption>Ema funcionando en mi computador, en diciembre de 2026.</figcaption>
+      </figure>
+  </section>
+  <section class="ema suelta" aria-labelledby="t-decide">
+    <div class="marco">
+      <div>
+        <h2 id="t-decide">Mira cómo decide</h2>
+        <p>Ema prueba primero lo más simple y seguro. Solo pasa al paso siguiente si no pudo resolver la orden.</p>
+        <div class="ordenes" role="group" aria-label="Elige una orden" hidden>
+          <button type="button" data-p="1" aria-pressed="false">¿Cuánto es $250.000 más IVA?</button>
+          <button type="button" data-p="2" aria-pressed="false">¿Qué materiales pide el taller?</button>
+          <button type="button" data-p="3" aria-pressed="false">Oye, déjame lista esa cotización</button>
+          <button type="button" data-p="4" aria-pressed="false">Compara estas dos propuestas</button>
+        </div>
+        <p class="respuesta" id="respuesta" role="status"></p>
+        <p class="estado">Ejemplos para mostrar la idea. No es Ema funcionando en vivo.</p>
+      </div>
+      <figure>
+        <figcaption>Se detiene en el primer paso que resuelve la orden.</figcaption>
+        <ol id="pasos">
+          <li><strong>Reglas exactas</strong><span>IVA, márgenes, cotizaciones y flujo de caja. Los números los calcula Python, no la IA.</span></li>
+          <li><strong>Mis documentos</strong><span>Busca la respuesta en una base revisada y muestra de qué archivo salió.</span></li>
+          <li><strong>Modelo en el computador</strong><span>Entiende órdenes dichas con palabras de todos los días.</span></li>
+          <li><strong>Claude</strong><span>Paso opcional, para razonar a fondo. Tiene un tope de gasto diario y todavía no lo activo.</span></li>
+        </ol>
+      </figure>
+    </div>
+  </section>
+  <section class="marco bloque" aria-labelledby="t-cuide">
+    <h2 id="t-cuide">Lo que cuidé al construirla</h2>
+    <ul class="claro">
+      <li><strong>Números confiables.</strong> Una IA puede equivocarse al sumar. Por eso los cálculos los hace un programa con reglas fijas.</li>
+      <li><strong>Respuestas con respaldo.</strong> Cuando usa un documento, dice cuál es, y así se puede revisar.</li>
+      <li><strong>Control de las personas.</strong> Pide confirmación antes de ejecutar acciones delicadas.</li>
+      <li><strong>Costo acotado.</strong> En los siete días que muestra la captura respondió 26 veces sin gastar en servicios de IA pagados.</li>
+    </ul>
+    <h2 class="sigue">En qué está hoy</h2>
+    <p class="parrafo">La uso yo, en mi computador. El siguiente paso es probarla con pymes, partiendo por una sola tarea repetida y midiendo cuánto tiempo ahorra.</p>
+  </section>
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+    <div class="marco">
+      <h2 id="t-contacto">¿Qué tarea repites todas las semanas?</h2>
+      <p>Cuéntamela y vemos si conviene automatizarla, y también si no conviene.</p>
+      <p class="acciones"><a class="boton" href="https://wa.me/56910213406">Escribirme por WhatsApp</a> <a href="https://www.linkedin.com/in/mendozamarcelo">LinkedIn</a> <a href="https://www.instagram.com/marcelomendozabiobio/">Instagram</a></p>
+      <p class="numero">WhatsApp: +56 9 1021 3406</p>
+    </div>
+  </section>
+</main>
+
+<footer class="marco pie">
+  <p>Marcelo Mendoza, Región del Biobío, Chile.</p>
+  <p><a href="../../">Volver a la portada</a></p>
+</footer>
+<script src="../../js/ema.js"></script>
+</body>
+</html>

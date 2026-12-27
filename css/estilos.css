@@ -126,3 +126,79 @@ img{display:block;max-width:100%;height:auto}
 .pie{padding-block:1.75rem 2.5rem;display:flex;flex-wrap:wrap;gap:.35rem 2rem;justify-content:space-between;font-size:.95rem;color:var(--suave)}
 .junto{white-space:nowrap}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lienzo .cambia{animation:none}}
+
+/* Fichas de proyectos y página de Pro Gestión */
+.inicio.ficha{padding-block:1.5rem clamp(3rem,7vw,5rem)}
+.inicio.ficha h1{font-size:clamp(2.6rem,1.2rem + 6.4vw,5.5rem);margin-top:clamp(2.5rem,7vw,5rem)}
+.inicio.ficha h1 small{display:block;margin-top:.5rem;font-size:.36em;font-weight:600;font-stretch:112%;letter-spacing:0;line-height:1.2}
+.inicio.ficha .frase{max-width:42ch}
+.inicio .estado{margin-top:1rem;color:#b9cbe0}
+.inicio nav.ruta{margin-top:0;gap:.25rem 1.25rem}
+.inicio nav.ruta a{padding-block:.6rem}
+@media(max-width:39.99rem){.inicio nav.ruta a:first-child{flex-basis:100%;padding-bottom:0}}
+.bloque{padding-block:clamp(3.5rem,8vw,6rem)}
+.bloque p{margin-top:.75rem}
+.parrafo{max-width:62ch}
+.sigue{margin-top:clamp(2.75rem,6vw,4rem)}
+.dos,.modos{display:grid;gap:2.25rem 3.5rem}
+.dos h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2rem)}
+.modos{margin-top:2rem;border-top:2px solid var(--azul);padding-top:1.5rem}
+.modos h3{font-size:1.35rem;font-stretch:108%}
+.modos p{max-width:46ch}
+.bloque .nota{margin-top:2rem;font-weight:600}
+@media(min-width:48rem){.dos,.modos{grid-template-columns:1fr 1fr}}
+.claro{list-style:none;padding:0;margin-top:1.75rem;border-top:2px solid var(--azul)}
+.claro li{padding-block:1rem;border-bottom:1px solid #c5d2e2}
+.catalogo details{border-top:2px solid var(--azul);background:var(--blanco);margin-top:1rem;padding-inline:1.15rem}
+.catalogo .intro+details{margin-top:2rem}
+.catalogo summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 1rem;padding-block:1.1rem}
+.catalogo summary::-webkit-details-marker{display:none}
+.catalogo summary h3{font-size:1.35rem;font-stretch:108%}
+.catalogo summary span{grid-row:2;color:var(--suave);font-size:.95rem}
+.catalogo summary::after{content:"";grid-column:2;grid-row:1/3;width:.7rem;height:.7rem;border:solid var(--azul);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.catalogo details[open] summary::after{transform:rotate(225deg)}
+.catalogo details .intro{margin-top:0}
+.catalogo dl{margin:1rem 0 0;padding-bottom:.5rem}
+.catalogo dl>div{padding-block:.8rem;border-top:1px solid #c5d2e2;display:grid;gap:.15rem 2rem}
+.catalogo dt{font-weight:700}
+.catalogo dd{margin:0}
+@media(min-width:52rem){.catalogo dl>div{grid-template-columns:20rem 1fr}}
+.ema.suelta{margin-top:0}
+.ordenes{display:grid;gap:.6rem;margin-top:1.5rem}
+.ordenes[hidden]{display:none}
+.ordenes button{font:600 1rem/1.3 "Mona Sans",system-ui,sans-serif;text-align:left;min-height:2.75rem;padding:.65rem 1rem;border:2px solid #8fa8c6;border-radius:4px;background:transparent;color:var(--blanco);cursor:pointer}
+.ordenes button:hover{border-color:var(--blanco)}
+.ordenes button[aria-pressed=true]{background:var(--blanco);border-color:var(--blanco);color:var(--azul)}
+.ema p.respuesta{min-height:5.1rem;margin-top:1.25rem;font-size:1.15rem;line-height:1.5;font-weight:600;color:var(--blanco)}
+#pasos li{transition:opacity .25s}
+#pasos .despues{opacity:.6}
+#pasos li:not(.activo)::before{background:#b9cbe0}
+#pasos .activo strong{color:var(--oro)}
+.demo{display:grid;gap:2rem 3.5rem}
+.alerta{margin-top:1.5rem;min-height:3.2rem;font-size:1.15rem;line-height:1.4;font-weight:700}
+.demo .estado{margin-top:1rem;max-width:46ch}
+.stock{list-style:none;padding:0;border-top:2px solid var(--azul)}
+.stock li{background:var(--blanco);padding:1rem 1.15rem;border-bottom:1px solid #c5d2e2;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem 1.5rem}
+.stock h3{font-size:1.15rem}
+.stock .estado{margin-top:.1rem}
+.stock .marca{display:inline-block;margin-top:.4rem;padding:.15rem .6rem;border-radius:3px;font-weight:700;font-size:.95rem;background:var(--cielo)}
+.stock .bajo .marca{background:#a3261c;color:var(--blanco)}
+.stock .sobre .marca{background:var(--oro)}
+.mandos{display:flex;align-items:center;gap:.5rem}
+.mandos strong{min-width:4.2rem;text-align:center;font-size:1.25rem}
+.mandos button{width:2.75rem;height:2.75rem;border:2px solid var(--azul);border-radius:4px;background:var(--blanco);color:var(--azul);font:700 1.35rem/1 "Mona Sans",system-ui,sans-serif;cursor:pointer}
+.mandos button:hover{background:var(--cielo)}
+.mandos button:disabled{opacity:.4;cursor:default}
+@media(min-width:56rem){.demo{grid-template-columns:1fr 1.25fr;align-items:start}}
+.consultora{margin-top:clamp(4rem,9vw,7rem)}
+.consultora p{margin-top:.9rem;max-width:62ch}
+@media(prefers-reduced-motion:reduce){#pasos li{transition:none}}
+.captura{overflow-x:auto;border-radius:6px;background:#0a101e}
+.captura img{width:100%}
+.ema figcaption{margin-top:.75rem}
+.vista{padding-bottom:clamp(3.5rem,8vw,6rem)}
+.vista figure{margin:0}
+.vista figcaption{margin-top:.75rem;color:var(--suave)}
+.numero{font-weight:600}
+@media(max-width:47.99rem){.captura img{width:auto;max-width:none;height:26rem}}
+.ema .marco>*{min-width:0}

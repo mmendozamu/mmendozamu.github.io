@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mmendozamu.github.io/sitemap.xml

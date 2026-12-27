@@ -8,6 +8,8 @@ Es un sitio estático, sin dependencias ni rastreadores. Se edita directamente y
 |---|---|
 | `index.html` | Textos y estructura |
 | `css/estilos.css` | Colores, tipografía y diseño |
+| `pro-gestion/` | Servicios de Pro Gestión |
+| `proyectos/` | Fichas de Ema System y Trazia |
 | `js/lienzo.js` | Textos del Canvas según quién lo mira |
 | `img/` | Ícono, imagen para compartir y captura del juego |
 | `fonts/` | Mona Sans, con licencia SIL OFL |
@@ -19,4 +21,4 @@ Copia uno de los bloques `<li>` de la sección "Proyectos" en `index.html` y cam
 
 ## Si cambia el nombre de usuario o el dominio
 
-Los enlaces entre proyectos son relativos y siguen funcionando. Solo hay que buscar `mmendozamu` en `index.html` y en este archivo, y reemplazarlo.
+Los enlaces entre proyectos son relativos y siguen funcionando. Hay que buscar `mmendozamu.github.io` en las páginas `.html`, `sitemap.xml`, `robots.txt` y este archivo, y reemplazarlo.
