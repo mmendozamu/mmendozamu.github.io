@@ -63,3 +63,13 @@
   .tablero .costos p,.tablero .ingresos p{margin:0}
   .tablero .costos .ir,.tablero .ingresos .ir{margin:0;padding:0}
 }
+
+@media print{
+  .hero .marco{grid-template-columns:1fr 14rem;gap:1.5rem}.hero h1{font-size:38pt}.dice{padding-block:1.5rem}.retrato{width:100%}.hero .frase{font-size:12.5pt}
+  .caminos{grid-template-columns:1fr 1fr 1fr}.caminos article{padding:1.1rem!important}.caminos h2{font-size:15pt}
+  .hero,.caminos,.tablero{break-inside:avoid-page}
+  .tablero .lienzo{grid-template-columns:repeat(4,1fr);grid-template-areas:none}.tablero .lienzo>section{grid-area:auto;padding:.7rem;break-inside:avoid}.tablero .lienzo>.valor{grid-column:1/-1}.tablero .valor p[data-b]{font-size:14pt}.tablero .lienzo p{font-size:9pt}
+  .ema-a .capturas img,.ema-a img{width:100%;min-width:0;height:auto}.ruta-a{break-inside:avoid}
+  .tablero{padding-block:1.5rem}.ruta-a{padding-top:1.5rem}
+  .ema-a{grid-template-columns:1.3fr 1fr}.lista{grid-template-columns:repeat(3,1fr);column-gap:1.25rem}
+}

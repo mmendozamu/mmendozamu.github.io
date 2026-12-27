@@ -10,7 +10,7 @@ Es un sitio estático, sin dependencias. Las visitas se cuentan con Cloudflare W
 | `css/estilos.css` | Colores, tipografía y diseño de todas las páginas |
 | `css/portada.css` | Diseño propio de la portada |
 | `pro-gestion/` | Servicios de Pro Gestión |
-| `talleres/` | Los siete talleres |
+| `talleres/` | Los quince talleres |
 | `autodiagnostico/` | Las diez preguntas; las recomendaciones están en `js/autodiagnostico.js` |
 | `recursos/` | Artículos, plantillas y la ficha de talleres en PDF |
 | `proyectos/` | Fichas de Ema System y Trazia |
