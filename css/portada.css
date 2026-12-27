@@ -5,8 +5,9 @@
 .hero h1{font-size:clamp(3.1rem,1.2rem + 8vw,7rem);font-weight:850;font-stretch:125%;line-height:.93;letter-spacing:-.03em}
 .hero .frase{max-width:36ch;font-size:clamp(1.15rem,1rem + .7vw,1.45rem)}
 .hero .acciones a:not(.boton){color:var(--blanco)}
-.retrato{justify-self:center;width:min(19rem,80%);aspect-ratio:580/667;object-fit:cover;border:solid var(--oro);border-width:.7rem .7rem 0;border-radius:50% 50% 0 0/44% 44% 0 0}
-@media(min-width:56rem){.hero .marco{grid-template-columns:1fr 24rem;gap:3rem}.dice{padding-bottom:clamp(3.5rem,7vw,6rem)}.retrato{width:100%}}
+.retrato{order:-1;justify-self:start;width:9.5rem;margin:2.25rem 0 -4rem;aspect-ratio:1;object-fit:cover;object-position:50% 38%;border:.4rem solid var(--oro);border-radius:50%}
+.dice{padding-bottom:2.75rem}
+@media(min-width:56rem){.hero .marco{grid-template-columns:1fr 25rem;gap:3rem;align-items:center}.dice{padding-bottom:clamp(3.5rem,7vw,6rem)}.retrato{order:0;width:100%;margin:0;border-width:.7rem}}
 .caminos{display:grid}
 .caminos article{padding:clamp(2.25rem,4vw,3.5rem) max(1.25rem,calc((100vw - 72rem)/2));display:flex;flex-direction:column}
 .caminos h2{font-size:clamp(1.6rem,1.2rem + 1.3vw,2.15rem);max-width:14ch}
@@ -65,7 +66,7 @@
 }
 
 @media print{
-  .hero .marco{grid-template-columns:1fr 14rem;gap:1.5rem}.hero h1{font-size:38pt}.dice{padding-block:1.5rem}.retrato{width:100%}.hero .frase{font-size:12.5pt}
+  .hero .marco{grid-template-columns:1fr 14rem;gap:1.5rem}.hero h1{font-size:38pt}.dice{padding-block:1.5rem}.retrato{order:0;width:100%;margin:0}.hero .marco{align-items:center}.hero .frase{font-size:12.5pt}
   .caminos{grid-template-columns:1fr 1fr 1fr}.caminos article{padding:1.1rem!important}.caminos h2{font-size:15pt}
   .hero,.caminos,.tablero{break-inside:avoid-page}
   .tablero .lienzo{grid-template-columns:repeat(4,1fr);grid-template-areas:none}.tablero .lienzo>section{grid-area:auto;padding:.7rem;break-inside:avoid}.tablero .lienzo>.valor{grid-column:1/-1}.tablero .valor p[data-b]{font-size:14pt}.tablero .lienzo p{font-size:9pt}
