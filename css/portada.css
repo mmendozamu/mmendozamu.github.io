@@ -45,9 +45,9 @@
 .tablero .lienzo h3 a:focus-visible::after{outline:3px solid var(--oro);outline-offset:2px}
 .tablero .lienzo small{margin-top:.15rem;font-stretch:100%}
 .tablero .ir{margin-top:auto;padding-top:.7rem;font-weight:700;color:var(--azul);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
-.tablero .lienzo>section{transition:background-color .25s}
+.tablero .lienzo>section:not(.valor){background:linear-gradient(var(--oro),var(--oro)) 0 0/0 5px no-repeat var(--blanco);transition:background-size .35s cubic-bezier(.2,.7,.2,1),background-color .25s}
 .tablero .ir{transition:text-underline-offset .2s,text-decoration-color .2s}
-@media(hover:hover){.tablero .lienzo>section:not(.valor):hover{background:var(--cielo)}.tablero .lienzo>section:hover .ir{text-decoration-color:var(--oro);text-decoration-thickness:2px;text-underline-offset:.32em}}
+@media(hover:hover){.tablero .lienzo>section:not(.valor):hover{background-size:100% 5px}[data-efecto=suave] .tablero .lienzo>section:not(.valor):hover,[data-efecto=nada] .tablero .lienzo>section:not(.valor):hover{background-size:0 5px;background-color:var(--cielo)}.tablero .lienzo>section:hover .ir{text-decoration-color:var(--oro);text-decoration-thickness:2px;text-underline-offset:.32em}}
 .tablero .lienzo>.valor{justify-content:center;padding:1.6rem 1.35rem 1.75rem}
 .tablero .valor h3{font-size:1.35rem}
 .tablero .valor p[data-b]{font-size:clamp(1.35rem,1.1rem + .9vw,1.75rem);line-height:1.28;font-weight:700;text-wrap:pretty}
@@ -66,6 +66,11 @@
   .tablero .costos p,.tablero .ingresos p{margin:0}
   .tablero .costos .ir,.tablero .ingresos .ir{margin:0;padding:0}
 }
+
+.retrato{transition:box-shadow .35s}
+@media(hover:hover){.retrato:hover{box-shadow:0 0 0 .45rem #dda53855}:is([data-efecto=suave],[data-efecto=nada]) .retrato:hover{box-shadow:none}}
+.credito{margin-top:1rem;font-size:.95rem;color:#dfe8f3}.credito a{color:inherit}
+@media(max-width:61.99rem){.credito{margin-inline:.5rem}}
 
 @media print{
   .hero .marco{grid-template-columns:1fr 14rem;gap:1.5rem}.hero h1{font-size:38pt}.dice{padding-block:1.5rem}.retrato{order:0;width:100%;margin:0}.hero .marco{align-items:center}.hero .frase{font-size:12.5pt}

@@ -8,16 +8,16 @@ h2{font-size:clamp(1.65rem,1.2rem + 2vw,2.5rem);font-weight:750;font-stretch:112
 h3{font-size:1.0625rem;font-weight:700;line-height:1.3}
 a{color:var(--azul);text-underline-offset:.2em;text-decoration-thickness:1px}
 a{transition:text-underline-offset .2s,text-decoration-color .2s}
-@media(hover:hover){a:hover{text-decoration-thickness:2px;text-decoration-color:var(--oro);text-underline-offset:.32em}.boton:hover{background-size:100% 3px}}
+@media(hover:hover){a:hover{text-decoration-thickness:2px;text-decoration-color:var(--oro);text-underline-offset:.32em}.boton:hover:not(:disabled){background-size:100% 100%;color:var(--sobre)}}
 :focus-visible{outline:3px solid var(--oro);outline-offset:3px;border-radius:2px}
 img{display:block;max-width:100%;height:auto}
 .marco{width:min(100% - 2.5rem,72rem);margin-inline:auto}
 .saltar{position:absolute;left:1rem;top:-4rem;background:var(--oro);color:var(--tinta);padding:.6rem 1rem;z-index:2}
 .saltar:focus{top:1rem}
-.boton{--linea:var(--tinta);display:inline-block;padding:.7rem 1.25rem;background:linear-gradient(var(--linea),var(--linea)) 0 100%/0 3px no-repeat var(--oro);transition:background-size .32s cubic-bezier(.2,.7,.2,1),transform .12s;color:var(--tinta);font-weight:700;text-decoration:none;border-radius:4px}
+.boton{--entra:var(--tinta);--sobre:var(--blanco);display:inline-block;padding:.7rem 1.25rem;background:linear-gradient(var(--entra),var(--entra)) 0 100%/0 100% no-repeat var(--oro);transition:background-size .32s cubic-bezier(.2,.7,.2,1),color .2s,transform .12s;color:var(--tinta);font-weight:700;text-decoration:none;border-radius:4px}
 .boton:active{transform:scale(.98)}
-.boton.oscuro{--linea:var(--oro);background-color:var(--azul);color:var(--blanco)}
-.uno .boton,.invita .boton,.tres .boton{--linea:var(--blanco)}
+.boton.oscuro{--entra:var(--oro);--sobre:var(--tinta);background-color:var(--azul);color:var(--blanco)}
+.hero .boton,.inicio .boton,.contacto .boton,.uno .boton,.invita .boton,.tres .boton,.valor .boton{--entra:var(--blanco);--sobre:var(--tinta)}
 
 .inicio{background:var(--azul);color:var(--blanco);padding-block:clamp(3.5rem,9vw,7rem) clamp(7rem,13vw,10rem)}
 .inicio h1{font-size:clamp(2.85rem,1rem + 8.4vw,7.25rem);font-weight:850;font-stretch:125%;line-height:.95;letter-spacing:-.025em}
@@ -124,7 +124,7 @@ img{display:block;max-width:100%;height:auto}
 .contacto{background:var(--azul);color:var(--blanco);padding-block:clamp(2.5rem,5.5vw,4.25rem)}
 .contacto p{margin-top:1rem;max-width:56ch;color:#dfe8f3}
 .contacto a:not(.boton){color:var(--blanco)}
-.pie{padding-block:1.75rem 2.5rem;display:flex;flex-wrap:wrap;gap:.35rem 2rem;justify-content:space-between;font-size:.95rem;color:var(--suave)}
+.pie{min-height:4rem;padding-block:.6rem;display:flex;flex-wrap:wrap;align-items:center;gap:0 2rem;justify-content:space-between;font-size:.95rem;color:var(--suave)}
 .junto{white-space:nowrap}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lienzo .cambia{animation:none}}
 
@@ -286,7 +286,7 @@ button.boton:disabled{background:#c5d2e2;color:#4c5f78;cursor:default}
 .invita p{margin-top:.6rem;max-width:52ch}
 @media(min-width:52rem){.invita .marco{grid-template-columns:1fr auto}}
 .invita+.consultora{margin-top:clamp(2.5rem,5.5vw,4.25rem)}
-.boton.claro{--linea:var(--oro);background-color:var(--blanco);color:var(--azul)}
+.boton.claro{--entra:var(--oro);--sobre:var(--tinta);background-color:var(--blanco);color:var(--azul)}
 
 /* Barra superior de todas las páginas */
 html{scroll-padding-top:65px}
@@ -370,15 +370,16 @@ html{scroll-padding-top:65px}
 @media print{.salida{position:static}}
 
 /* Cambios de color suaves en botones secundarios */
-.elegir button,.simple,.mandos button,.ordenes button,.test label,.frases button{transition:background-color .2s,border-color .2s,color .2s}
+.elegir button,.simple,.mandos button,.ordenes button,.test label{transition:background-color .2s,border-color .2s,color .2s}
+.frases button{transition:background-size .32s cubic-bezier(.2,.7,.2,1),border-color .2s,color .2s}
 
 /* Orientador de la portada */
 .orienta{background:var(--cielo);padding-block:clamp(2.5rem,5.5vw,4rem)}
 .orienta .intro{max-width:60ch}
 .frases{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
-.frases button{font:600 1rem/1.25 "Mona Sans",system-ui,sans-serif;min-height:2.75rem;padding:.5rem 1rem;border:2px solid var(--azul);border-radius:4px;background:transparent;color:var(--azul);cursor:pointer}
-.frases .etapa{background:var(--azul);color:var(--blanco)}
-@media(hover:hover){.frases button:hover{background:var(--blanco)}.frases .etapa:hover{background:var(--tinta);border-color:var(--tinta)}}
+.frases button{font:600 1rem/1.25 "Mona Sans",system-ui,sans-serif;min-height:2.75rem;padding:.5rem 1rem;border:2px solid var(--azul);border-radius:4px;background:linear-gradient(var(--azul),var(--azul)) 0 0/0 100% no-repeat;color:var(--azul);cursor:pointer}
+.frases .etapa{background-image:linear-gradient(var(--oro),var(--oro));background-color:var(--azul);color:var(--blanco)}
+@media(hover:hover){.frases button:hover{background-size:100% 100%;color:var(--blanco)}.frases .etapa:hover{color:var(--tinta);border-color:var(--oro)}}
 #o-form{display:flex;flex-wrap:wrap;gap:.5rem .75rem;margin-top:1.5rem;max-width:46rem}
 #o-form label{width:100%;font-weight:650}
 #o-texto{flex:1 1 16rem;min-width:0;font:inherit;color:inherit;min-height:3.1rem;padding:.6rem .85rem;border:2px solid var(--azul);border-radius:4px;background:var(--blanco)}
@@ -394,5 +395,37 @@ html{scroll-padding-top:65px}
 #o-respuesta .acciones{grid-column:1/-1;margin-top:0}
 @media(min-width:56rem){#o-respuesta{grid-template-columns:1fr 1fr}#o-respuesta>article+article{margin-top:1.9rem}#o-respuesta article:only-of-type{grid-column:1/-1;max-width:46rem}}
 @media(max-width:26rem){#o-respuesta dl div{grid-template-columns:1fr}}
-@media print{.orienta{display:none}}
+@media print{.orienta,.panel-efectos,.pie nav{display:none}}
+/* Efecto con carácter: el ícono acompaña y la foto responde */
+.boton svg{transition:transform .28s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){.boton:hover svg{transform:translateX(3px) rotate(-6deg)}}
+
+/* Los otros estilos, solo para comparar con ?efectos */
+[data-efecto=suave] .boton{background-size:0 3px}
+[data-efecto=suave] .boton:hover svg,[data-efecto=nada] .boton:hover svg{transform:none}
+[data-efecto=nada] .boton,[data-efecto=nada] .barra nav a,[data-efecto=nada] .frases button{background-image:none!important;transition:none}
+@media(hover:hover){
+[data-efecto=suave] .boton:hover:not(:disabled){background-size:100% 3px}
+[data-efecto] :is(.boton,.frases button){--fija:var(--tinta)}
+[data-efecto] :is(.boton.oscuro,.frases .etapa){--fija:var(--blanco)}
+[data-efecto] :is(.boton.claro,.frases button:not(.etapa)){--fija:var(--azul)}
+:is([data-efecto=suave],[data-efecto=nada]) :is(.boton,.frases button):hover:not(:disabled){color:var(--fija)}
+[data-efecto=suave] .frases button{background-size:0 3px;background-position:0 100%}
+[data-efecto=suave] .frases button:hover{background-size:100% 3px}
+}
+.panel-efectos{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:4;display:flex;align-items:center;gap:.35rem;padding:.5rem .6rem .5rem 1rem;background:var(--tinta);color:var(--blanco);border-radius:6px;font-size:.95rem;white-space:nowrap}
+.panel-efectos span{margin-right:.35rem}
+.panel-efectos button{font:600 .95rem/1.2 "Mona Sans",system-ui,sans-serif;min-height:2.5rem;padding:.4rem .8rem;border:0;border-radius:4px;background:transparent;color:var(--blanco);cursor:pointer}
+.panel-efectos button[aria-pressed=true]{background:var(--oro);color:var(--tinta)}
+@media(max-width:26rem){.panel-efectos span{display:none}.panel-efectos{padding-left:.6rem}}
+
+/* Enlaces del pie, con espacio para el dedo */
+.pie nav{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.pie nav a{display:inline-block;padding-block:.55rem}
+
+/* Página de privacidad y condiciones */
+.articulo h3{font-size:1.2rem;font-weight:700;margin-top:1.9rem}
+.articulo h3+*{margin-top:.35rem}
+.articulo h2+h3{margin-top:1.25rem}
+.articulo .indice{margin-top:1.1rem}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}.boton:active{transform:none}}
