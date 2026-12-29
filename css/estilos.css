@@ -373,6 +373,23 @@ html{scroll-padding-top:65px}
 .elegir button,.simple,.mandos button,.ordenes button,.test label{transition:background-color .2s,border-color .2s,color .2s}
 .frases button{transition:background-size .32s cubic-bezier(.2,.7,.2,1),border-color .2s,color .2s}
 
+/* Tipos de asistente en Soluciones digitales */
+.cerebros{background:var(--azul);color:var(--blanco);padding-block:clamp(2.75rem,5.5vw,4.25rem);margin-top:clamp(2.5rem,5.5vw,4.25rem)}
+.cerebros+.proyectos{margin-top:0}
+.cerebros .intro{color:#dfe8f3;max-width:60ch}
+.cerebros a:not(.boton){color:var(--blanco)}
+.cerebros .boton{--entra:var(--blanco);--sobre:var(--tinta)}
+.tres-c{margin-top:2.25rem;display:grid;gap:2.75rem 3rem}
+.tres-c h3{margin-top:.9rem;font-size:1.5rem;font-stretch:112%;line-height:1.2}
+.tres-c article>p{margin-top:.35rem;font-weight:600}
+.tres-c dl{margin:1rem 0 0;display:grid;gap:.9rem}
+.tres-c dl div{border-top:1px solid #6f8aac;padding-top:.7rem}
+.tres-c dt{color:#c6d4e5}.tres-c dd{margin:.1rem 0 0}
+.nodos{display:block;max-width:100%}.nodos circle{fill:var(--oro)}.nodos .base{fill:var(--azul);stroke:var(--blanco);stroke-width:3}.nodos path{stroke:var(--oro);stroke-width:3}
+.consejo{margin-top:2.5rem;max-width:62ch}
+@media(min-width:56rem){.tres-c{grid-template-columns:repeat(3,1fr)}.tres-c article{display:grid;grid-template-rows:subgrid;grid-row:span 4;gap:0}}
+@media print{.tres-c article{break-inside:avoid}}
+
 /* Orientador de la portada */
 .orienta{background:var(--cielo);padding-block:clamp(2.5rem,5.5vw,4rem)}
 .orienta .intro{max-width:60ch}
