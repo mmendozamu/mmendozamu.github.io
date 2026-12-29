@@ -450,3 +450,18 @@ html{scroll-padding-top:65px}
 /* Videos de las fichas */
 .vista video{display:block;width:100%;height:auto;border-radius:6px;background:#0a101e}
 .vista figure.sigue{margin-top:1.5rem}
+
+/* Galería de proyectos en video */
+.boton.chico{padding:.6rem 1rem;font-size:1rem}
+.lista .acciones,.fichas .acciones,.galeria .acciones{margin-top:.9rem!important;gap:.6rem 1rem}
+.lista li{display:flex;flex-direction:column}.lista li>.acciones{margin-top:auto!important;padding-top:.9rem}
+.acciones.todos{margin-top:2.5rem!important}
+.galeria{margin-top:1.75rem;display:grid;gap:2.75rem 3rem}
+.galeria article{min-width:0;scroll-margin-top:7rem}
+.galeria video{display:block;width:100%;height:auto;aspect-ratio:8/5;background:#0a101e}
+.galeria h3,.ema-g h3{margin-top:1.1rem;font-size:1.5rem;font-stretch:110%}
+.galeria p,.ema-g p{margin-top:.4rem;max-width:56ch}
+.ema-g{margin-top:3rem;padding-top:2.25rem;border-top:2px solid var(--azul);display:grid;gap:1rem 3rem;align-items:center}
+.ema-g>*{min-width:0}
+@media(min-width:52rem){.galeria{grid-template-columns:1fr 1fr}.ema-g{grid-template-columns:1.5fr 1fr}.ema-g h3{margin-top:0}.galeria article:only-child{grid-column:1/-1;display:grid;grid-template-columns:1.5fr 1fr;gap:0 3rem;grid-template-rows:1fr auto auto auto 1fr}.galeria article:only-child video{grid-row:1/-1}.galeria article:only-child h3{align-self:end;margin-top:0}}
+@media print{.galeria video{display:none}}

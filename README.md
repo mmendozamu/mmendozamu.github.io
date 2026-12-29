@@ -14,20 +14,20 @@ Es un sitio estático, sin dependencias. Las visitas se cuentan con Cloudflare W
 | `digital/` | Soluciones digitales |
 | `autodiagnostico/` | Las diez preguntas; las recomendaciones están en `js/autodiagnostico.js` |
 | `recursos/` | Artículos, plantillas y la ficha de talleres en PDF |
-| `proyectos/` | Fichas de Ema System, el asistente de WhatsApp, Trazia y los puntos de venta Pro Gestión Almacén y Pro Gestión Café |
+| `proyectos/` | Galería de proyectos en video y fichas de Ema System, el asistente de WhatsApp, Trazia y los puntos de venta Pro Gestión Almacén y Pro Gestión Café |
 | `privacidad/` | Política de privacidad y condiciones de uso. Al cambiarla, actualizar versión y fecha |
 | `sitemap.xml` | Mapa para los buscadores. Al cambiar una página, actualizar su fecha en `lastmod` |
 | `1f7c…640e.txt` | Clave pública de IndexNow, para avisar los cambios a Bing. No es secreta y no hay que borrarla |
 | `js/efectos.js` | Panel para comparar efectos; solo aparece con `?efectos` en la dirección |
 | `js/lienzo.js` | Textos del Canvas según quién lo mira |
 | `img/` | Ícono, imagen para compartir y capturas: `ema-*` de Ema, `whatsapp-*` del asistente, `pos-*` de los puntos de venta. `compartir-*` son las imágenes al compartir un enlace |
-| `video/` | Videos cortos de los puntos de venta, sin audio y con datos de ejemplo |
+| `video/` | Videos cortos de los proyectos, sin audio y con datos de ejemplo |
 | `fonts/` | Mona Sans, con licencia SIL OFL |
 | `404.html` | Aviso cuando una dirección no existe |
 
 ## Agregar un proyecto
 
-Copia uno de los bloques `<li>` de la sección "Proyectos" en `index.html` y cambia el nombre, la descripción y el estado.
+Copia uno de los bloques `<li>` de la sección "Proyectos" en `index.html` y cambia el nombre, la descripción y el estado. Si tiene video, suma también un `<article>` en `proyectos/index.html`.
 
 ## Si cambia el nombre de usuario o el dominio
 

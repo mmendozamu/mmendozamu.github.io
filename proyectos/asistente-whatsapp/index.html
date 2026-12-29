@@ -2,7 +2,7 @@
 <html lang="es-CL">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js; connect-src https://cloudflareinsights.com; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js; connect-src https://cloudflareinsights.com; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asistente de WhatsApp con IA que agenda reuniones | Marcelo Mendoza</title>
 <meta name="description" content="Asistente que responde WhatsApp por texto o audio, revisa la agenda y coordina reuniones en horarios libres. Creado por Marcelo Mendoza con n8n.">
@@ -22,7 +22,7 @@
 <link rel="icon" href="../../img/icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../img/icono-180.png">
 <link rel="preload" href="../../fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../css/estilos.css?v=2423210d">
+<link rel="stylesheet" href="../../css/estilos.css?v=9e8b30c0">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://mmendozamu.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Asistente de WhatsApp", "item": "https://mmendozamu.github.io/proyectos/asistente-whatsapp/"}]}
 </script>
@@ -32,7 +32,7 @@
 <header class="barra">
   <div class="marco">
     <a class="marca" href="../../">Marcelo Mendoza</a>
-    <nav aria-label="Principal"><a href="../../talleres/">Talleres</a> <a href="../../pro-gestion/">Consultoría</a> <a href="../../digital/">Digital</a> <a href="../../recursos/">Recursos</a> <a href="../../#trayectoria">Trayectoria</a> <a href="#contacto">Contacto</a></nav>
+    <nav aria-label="Principal"><a href="../../talleres/">Talleres</a> <a href="../../pro-gestion/">Consultoría</a> <a href="../../digital/">Digital</a> <a href="../../proyectos/">Proyectos</a> <a href="../../recursos/">Recursos</a> <a href="../../#trayectoria">Trayectoria</a></nav>
     <a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20contigo%20sobre%20" aria-label="Conversemos por WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Conversemos</a>
   </div>
 </header>
@@ -45,6 +45,13 @@
 </div>
 
 <main id="contenido">
+  <section class="marco bloque vista" aria-labelledby="t-video">
+    <h2 id="t-video">Míralo conversar</h2>
+    <figure class="sigue">
+      <video controls muted playsinline preload="none" width="1600" height="1000" poster="../../img/asistente-whatsapp-video.webp" aria-label="Video de 25 segundos. Una conversación de prueba: responde una consulta, revisa la agenda y ofrece horas libres."><source src="../../video/asistente-whatsapp.mp4" type="video/mp4">Tu navegador no muestra el video. <a href="../../video/asistente-whatsapp.mp4">Descárgalo aquí</a>.</video>
+      <figcaption>Recreación de una conversación de prueba, de 25 segundos y sin audio. Las respuestas son las que dio el asistente; los tiempos están acortados.</figcaption>
+    </figure>
+  </section>
   <section class="marco bloque dos" aria-label="El problema y la solución">
     <div><h2>El problema</h2><p>Quien atiende solo su negocio no alcanza a contestar todo. El mensaje llega cuando está en terreno o en una reunión, y para juntarse hay que escribirse varias veces hasta encontrar una hora.</p></div>
     <div><h2>Lo que hice</h2><p>Construí un asistente para mi consultora, Pro Gestión. Conversa con mi forma de hablar, explica mis servicios y ofrece solo las horas que tengo libres. Cuando agenda, me avisa por correo.</p></div>
@@ -102,7 +109,7 @@
 
 <footer class="marco pie">
   <p>Marcelo Mendoza, Región del Biobío, Chile</p>
-  <nav aria-label="Pie de página"><a href="../../">Portada</a> <a href="../../privacidad/#privacidad">Privacidad</a> <a href="../../privacidad/#condiciones">Condiciones de uso</a></nav>
+  <nav aria-label="Pie de página"><a href="#contacto">Contacto</a> <a href="../../">Portada</a> <a href="../../privacidad/#privacidad">Privacidad</a> <a href="../../privacidad/#condiciones">Condiciones de uso</a></nav>
 </footer>
 <script src="../../js/efectos.js?v=f509e7c6"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "75a44a1a9ccf4971a05fa679f5bfab12"}'></script>
