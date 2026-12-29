@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js; connect-src https://cloudflareinsights.com; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asistente de WhatsApp con IA que agenda reuniones | Marcelo Mendoza</title>
+<meta name="description" content="Asistente que responde WhatsApp por texto o audio, revisa la agenda y coordina reuniones en horarios libres. Creado por Marcelo Mendoza con n8n.">
+<meta name="theme-color" content="#1F3A5F">
+<link rel="canonical" href="https://mmendozamu.github.io/proyectos/asistente-whatsapp/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="Marcelo Mendoza">
+<meta property="og:title" content="Asistente de WhatsApp con IA que agenda reuniones | Marcelo Mendoza">
+<meta property="og:description" content="Asistente que responde WhatsApp por texto o audio, revisa la agenda y coordina reuniones en horarios libres. Creado por Marcelo Mendoza con n8n.">
+<meta property="og:url" content="https://mmendozamu.github.io/proyectos/asistente-whatsapp/">
+<meta property="og:image" content="https://mmendozamu.github.io/img/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Marcelo Mendoza. Talleres, consultoría y soluciones digitales. Región del Biobío, Chile.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/icono-180.png">
+<link rel="preload" href="../../fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/estilos.css?v=96989847">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://mmendozamu.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Asistente de WhatsApp", "item": "https://mmendozamu.github.io/proyectos/asistente-whatsapp/"}]}
+</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="marco">
+    <a class="marca" href="../../">Marcelo Mendoza</a>
+    <nav aria-label="Principal"><a href="../../talleres/">Talleres</a> <a href="../../pro-gestion/">Consultoría</a> <a href="../../digital/">Digital</a> <a href="../../recursos/">Recursos</a> <a href="../../#trayectoria">Trayectoria</a> <a href="#contacto">Contacto</a></nav>
+    <a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20conversar%20contigo%20sobre%20" aria-label="Conversemos por WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Conversemos</a>
+  </div>
+</header>
+<div class="inicio ficha">
+  <div class="marco">
+    <h1>Asistente de WhatsApp</h1>
+    <p class="frase">Responde consultas por texto o audio, revisa la agenda de verdad y deja la reunión tomada, con su enlace de videollamada.</p>
+    <p class="estado">Demo funcionando, hecha con n8n y la API de WhatsApp</p>
+  </div>
+</div>
+
+<main id="contenido">
+  <section class="marco bloque dos" aria-label="El problema y la solución">
+    <div><h2>El problema</h2><p>Quien atiende solo su negocio no alcanza a contestar todo. El mensaje llega cuando está en terreno o en una reunión, y para juntarse hay que escribirse varias veces hasta encontrar una hora.</p></div>
+    <div><h2>Lo que hice</h2><p>Construí un asistente para mi consultora, Pro Gestión. Conversa con mi forma de hablar, explica mis servicios y ofrece solo las horas que tengo libres. Cuando agenda, me avisa por correo.</p></div>
+  </section>
+  <section class="marco vista" aria-label="El asistente por dentro y en una conversación">
+      <figure>
+        <div class="captura" tabindex="0" role="region" aria-label="Captura del flujo en n8n, se puede deslizar"><img src="../../img/whatsapp-flujo.webp" width="1600" height="738" alt="Parte del flujo en n8n: junta los mensajes seguidos, lee los servicios y los calendarios, calcula las horas libres y se las entrega al agente de inteligencia artificial, que puede agendar y avisar por correo"></div>
+        <figcaption>El centro del flujo en n8n, el 29 de diciembre de 2026. Las horas libres se calculan antes de que la inteligencia artificial empiece a responder.</figcaption>
+      </figure>
+      <div class="capturas">
+        <div>
+        <figure><img src="../../img/whatsapp-entrada.webp" width="1300" height="454" loading="lazy" alt="Entrada del flujo en n8n: recibe el mensaje de WhatsApp, descarta los repetidos, limpia el texto, controla el abuso y separa texto, audio y otros formatos"><figcaption>La puerta de entrada. Comprueba que el mensaje venga de Meta, descarta los repetidos y pone un límite por contacto.</figcaption></figure>
+        <div class="sigue"><figure><img src="../../img/whatsapp-salida.webp" width="1300" height="1087" loading="lazy" alt="Salida del flujo en n8n: envía la respuesta por WhatsApp y, si no se puede entregar o algo falla, manda un correo de aviso"><figcaption>La salida. Si un mensaje no se puede entregar o algo falla, me llega un correo.</figcaption></figure></div>
+        </div>
+        <figure><img src="../../img/whatsapp-conversacion.webp" width="760" height="1678" loading="lazy" alt="Conversación de prueba. Una persona con una cafetería quiere vender por internet y el asistente le propone una tienda en línea. Pide reunirse hoy a las 15:00, el asistente responde que está ocupado y ofrece dos horas. Ella prefiere mañana a las 10:30 y el asistente confirma que está libre y le pide sus datos"><figcaption>Una conversación de prueba. Las respuestas son las que dio el asistente; la presenté con los colores de esta página para que se lea bien.</figcaption></figure>
+      </div>
+  </section>
+  <section class="ema suelta" aria-labelledby="t-recorrido">
+    <div class="marco">
+      <div>
+        <h2 id="t-recorrido">Qué pasa con cada mensaje</h2>
+        <p>La inteligencia artificial conversa, pero no manda en la agenda. Si intenta tomar una hora que no está libre, el sistema la rechaza.</p>
+        <p class="estado">Suele tardar unos 15 segundos, contando los 6 que espera por si la persona sigue escribiendo.</p>
+      </div>
+      <figure>
+        <figcaption>El recorrido, de la llegada a la respuesta.</figcaption>
+        <ol>
+          <li><strong>Escucha</strong><span>Lee el texto o transcribe el audio. Si llegan varios mensajes seguidos, los junta y responde una sola vez.</span></li>
+          <li><strong>Revisa</strong><span>Consulta mis servicios en una planilla y las horas ocupadas en seis calendarios. De los personales solo ve el horario, no el motivo.</span></li>
+          <li><strong>Responde</strong><span>Propone horas reales y pide los datos justos para coordinar.</span></li>
+          <li><strong>Agenda y avisa</strong><span>Crea la reunión con videollamada, envía la invitación y me manda un correo con el resumen.</span></li>
+        </ol>
+      </figure>
+    </div>
+  </section>
+  <section class="marco bloque" aria-labelledby="t-cuide">
+    <h2 id="t-cuide">Lo que cuidé al construirlo</h2>
+    <ul class="claro">
+      <li><strong>Transparencia.</strong> En el primer mensaje dice que es un asistente virtual. Si alguien quiere hablar conmigo, me avisa.</li>
+      <li><strong>Nada inventado.</strong> Solo ofrece los servicios de mi lista. No da precios ni confirma una reunión que no haya quedado creada.</li>
+      <li><strong>Datos protegidos.</strong> No pide RUT, claves ni tarjetas, y borra sus registros de mensajes después de 30 días.</li>
+      <li><strong>Un plan para las fallas.</strong> Si la inteligencia artificial no responde, la persona igual recibe un mensaje y a mí me llega un correo.</li>
+    </ul>
+    <h2 class="sigue">En qué está hoy</h2>
+    <p class="parrafo">Funciona como demo, con el número de prueba que entrega Meta. Pasó 59 pruebas automáticas en un entorno simulado, y en WhatsApp real ya conversó, entendió un audio, agendó y me avisó por correo. Todavía no atiende clientes: el siguiente paso es darle su propio número.</p>
+  </section>
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+    <div class="marco">
+      <h2 id="t-contacto">¿Cuántos mensajes se te quedan sin responder?</h2>
+      <p>Cuéntame cómo atiendes hoy y vemos si un asistente te sirve, y también si no.</p>
+      <p class="acciones"><a class="boton con-icono" href="https://wa.me/56910213406?text=Hola%20Marcelo%2C%20vi%20tu%20asistente%20de%20WhatsApp%20y%20me%20gustar%C3%ADa%20uno%20para%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12.5h5"/></svg>Escribirme por WhatsApp</a> <a class="boton claro" href="https://calendar.app.google/bbJz2wiqFJggZBwE7" target="_blank" rel="noopener">Reservar una hora</a> <a href="https://www.linkedin.com/in/mendozamarcelo" target="_blank" rel="noopener">LinkedIn</a> <a href="https://www.instagram.com/marcelomendozabiobio/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="marco pie">
+  <p>Marcelo Mendoza, Región del Biobío, Chile</p>
+  <nav aria-label="Pie de página"><a href="../../">Portada</a> <a href="../../privacidad/#privacidad">Privacidad</a> <a href="../../privacidad/#condiciones">Condiciones de uso</a></nav>
+</footer>
+<script src="../../js/efectos.js?v=f509e7c6"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "75a44a1a9ccf4971a05fa679f5bfab12"}'></script>
+</body>
+</html>

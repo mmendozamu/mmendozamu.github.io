@@ -14,13 +14,13 @@ Es un sitio estático, sin dependencias. Las visitas se cuentan con Cloudflare W
 | `digital/` | Soluciones digitales |
 | `autodiagnostico/` | Las diez preguntas; las recomendaciones están en `js/autodiagnostico.js` |
 | `recursos/` | Artículos, plantillas y la ficha de talleres en PDF |
-| `proyectos/` | Fichas de Ema System y Trazia |
+| `proyectos/` | Fichas de Ema System, el asistente de WhatsApp y Trazia |
 | `privacidad/` | Política de privacidad y condiciones de uso. Al cambiarla, actualizar versión y fecha |
 | `sitemap.xml` | Mapa para los buscadores. Al cambiar una página, actualizar su fecha en `lastmod` |
 | `1f7c…640e.txt` | Clave pública de IndexNow, para avisar los cambios a Bing. No es secreta y no hay que borrarla |
 | `js/efectos.js` | Panel para comparar efectos; solo aparece con `?efectos` en la dirección |
 | `js/lienzo.js` | Textos del Canvas según quién lo mira |
-| `img/` | Ícono, imagen para compartir y captura del juego |
+| `img/` | Ícono, imagen para compartir y capturas: `ema-*` de Ema, `whatsapp-*` del asistente |
 | `fonts/` | Mona Sans, con licencia SIL OFL |
 | `404.html` | Aviso cuando una dirección no existe |
 
