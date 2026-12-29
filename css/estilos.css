@@ -446,3 +446,7 @@ html{scroll-padding-top:65px}
 .articulo h2+h3{margin-top:1.25rem}
 .articulo .indice{margin-top:1.1rem}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}.boton:active{transform:none}}
+
+/* Videos de las fichas */
+.vista video{display:block;width:100%;height:auto;border-radius:6px;background:#0a101e}
+.vista figure.sigue{margin-top:1.5rem}
