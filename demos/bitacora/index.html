@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- Bitácora de reuniones. © 2026 Marcelo Mendoza -->
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js; connect-src https://cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitácora de reuniones: demo para probar | Marcelo Mendoza</title>
+<meta name="description" content="Prueba en línea una bitácora de reuniones: agenda, acuerdos, tareas con fecha, riesgos y estado de cada proyecto. Con datos inventados.">
+<link rel="canonical" href="https://mmendozamu.github.io/demos/bitacora/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Bitácora de reuniones: demo para probar | Marcelo Mendoza">
+<meta property="og:description" content="Prueba en línea una bitácora de reuniones: agenda, acuerdos, tareas con fecha, riesgos y estado de cada proyecto. Con datos inventados.">
+<meta property="og:url" content="https://mmendozamu.github.io/demos/bitacora/">
+<meta property="og:image" content="https://mmendozamu.github.io/img/compartir-proyectos.png">
+<link rel="icon" href="../../img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="bitacora.css?v=5657eebe">
+</head>
+<body>
+<p class="aviso">Demo con personas y empresas inventadas. Lo que anotes queda solo en tu navegador. <a href="../../proyectos/#bitacora">Volver a los proyectos</a></p>
+<header>
+<div class="wrap">
+<div class="top"><div><div class="brand">Mentoría en Innovación, Emprendimiento y Modelos de Negocio</div><h1>Bitácora de reuniones</h1><p id="lede">Cargando…</p></div>
+<svg class="pulse" viewBox="0 0 280 64" aria-hidden="true"><rect x="0" y="40" width="22" height="24" rx="11" fill="#24344F"/><rect x="32" y="30" width="22" height="34" rx="11" fill="#24344F"/><rect x="64" y="22" width="22" height="42" rx="11" fill="#24344F"/><rect x="96" y="10" width="22" height="54" rx="11" fill="#FFB547"/><path d="M128 38h40l10-26 14 44 10-30 8 12h70" fill="none" stroke="#5AB8FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<nav id="nav" aria-label="Secciones"></nav>
+</div>
+<div class="kband"><div class="wrap" style="padding:0"><div class="kpis" id="kpis"></div></div></div>
+</header>
+<main class="wrap">
+<section class="view" id="v-hoy"></section>
+<section class="view" id="v-tareas"></section>
+<section class="view" id="v-reuniones"></section>
+<section class="view" id="v-proyectos"></section>
+<section class="view" id="v-ajustes"></section>
+</main>
+<footer class="wrap" id="foot"></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="bitacora.js?v=83974347"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "75a44a1a9ccf4971a05fa679f5bfab12"}'></script>
+</body>
+</html>

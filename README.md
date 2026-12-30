@@ -15,6 +15,8 @@ Es un sitio estático, sin dependencias. Las visitas se cuentan con Cloudflare W
 | `autodiagnostico/` | Las diez preguntas; las recomendaciones están en `js/autodiagnostico.js` |
 | `recursos/` | Artículos, plantillas y la ficha de talleres en PDF |
 | `proyectos/` | Galería de proyectos en video y fichas de Ema System, el asistente de WhatsApp, Trazia y los puntos de venta Pro Gestión Almacén y Pro Gestión Café |
+| `skills/` | Skills para Claude, con sus archivos para descargar |
+| `demos/` | Demos que funcionan en el navegador, con datos inventados |
 | `privacidad/` | Política de privacidad y condiciones de uso. Al cambiarla, actualizar versión y fecha |
 | `sitemap.xml` | Mapa para los buscadores. Al cambiar una página, actualizar su fecha en `lastmod` |
 | `1f7c…640e.txt` | Clave pública de IndexNow, para avisar los cambios a Bing. No es secreta y no hay que borrarla |
@@ -22,7 +24,7 @@ Es un sitio estático, sin dependencias. Las visitas se cuentan con Cloudflare W
 | `js/lienzo.js` | Textos del Canvas según quién lo mira |
 | `img/` | Ícono, imagen para compartir y capturas: `ema-*` de Ema, `whatsapp-*` del asistente, `pos-*` de los puntos de venta. `compartir-*` son las imágenes al compartir un enlace |
 | `video/` | Videos cortos de los proyectos, sin audio y con datos de ejemplo |
-| `fonts/` | Mona Sans, con licencia SIL OFL |
+| `fonts/` | Mona Sans y, para las demos, Instrument Serif e Inter. Todas con licencia SIL OFL |
 | `404.html` | Aviso cuando una dirección no existe |
 
 ## Agregar un proyecto

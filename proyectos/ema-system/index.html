@@ -2,7 +2,7 @@
 <html lang="es-CL">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js; connect-src https://cloudflareinsights.com; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js; connect-src https://cloudflareinsights.com; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ema System, asistente de inteligencia artificial | Marcelo Mendoza</title>
 <meta name="description" content="Asistente de inteligencia artificial que calcula, cotiza, busca en documentos y prepara archivos en Word y Excel. Creada por Marcelo Mendoza.">
@@ -22,7 +22,7 @@
 <link rel="icon" href="../../img/icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../img/icono-180.png">
 <link rel="preload" href="../../fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../css/estilos.css?v=9e8b30c0">
+<link rel="stylesheet" href="../../css/estilos.css?v=f30cf024">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://mmendozamu.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Ema System", "item": "https://mmendozamu.github.io/proyectos/ema-system/"}]}
 </script>
@@ -40,11 +40,18 @@
   <div class="marco">
     <h1>Ema System</h1>
     <p class="frase">Un asistente de inteligencia artificial que calcula, cotiza, busca en documentos y prepara archivos, por voz o por escrito.</p>
-    <p class="estado">En uso propio, versión 1.4, hecha con Python</p>
+    <p class="estado">En uso propio, versión 1.5, hecha con Python</p>
   </div>
 </div>
 
 <main id="contenido">
+  <section class="marco bloque vista" aria-labelledby="t-video">
+    <h2 id="t-video">Mírala trabajar</h2>
+    <figure class="sigue">
+      <video controls muted playsinline preload="none" width="1600" height="1000" poster="../../img/ema-system-video.webp" aria-label="Video de 28 segundos. Valores del día, motores disponibles, conversión de UF a pesos y respuesta por voz."><source src="../../video/ema-system.mp4" type="video/mp4">Tu navegador no muestra el video. <a href="../../video/ema-system.mp4">Descárgalo aquí</a>.</video>
+      <figcaption>Grabada en mi computador el 29 de diciembre de 2026, sin audio. Corté las esperas y tapé los mensajes anteriores.</figcaption>
+    </figure>
+  </section>
   <section class="marco bloque dos" aria-label="El problema y la solución">
     <div><h2>El problema</h2><p>Cotizar, sacar el IVA, buscar un documento y volver a escribir lo mismo son tareas cortas. Juntas se llevan buena parte del día de un consultor o de una pyme.</p></div>
     <div><h2>Lo que hice</h2><p>Construí a Ema para mi propio trabajo de consultoría. Le hablo o le escribo, y ella hace el cálculo, encuentra el dato o deja listo el archivo en Word o Excel.</p></div>
