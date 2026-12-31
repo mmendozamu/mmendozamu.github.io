@@ -6,7 +6,7 @@
       quien: 'Personas que están partiendo, o que ya venden y quieren ordenarse.',
       hago: 'Talleres, mentoría, modelo de negocio y postulación a fondos públicos.',
       como: 'Mentorías personalizadas y talleres donde avanzas en tu propio negocio.',
-      conque: 'Canvas, matriz de mentoría y juegos para practicar decisiones.'
+      conque: 'Canvas, Matriz de Mentoría i+e y juegos para practicar decisiones.'
     },
     pyme: {
       valor: 'Procesos más ordenados, menos tareas repetidas y decisiones con los números a la vista.',
